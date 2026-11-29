@@ -1,0 +1,308 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T11:33:21+08:00",
+ "baseline": false,
+ "sources": {
+  "openrouter": {
+   "new": [],
+   "changed": [
+    {
+     "id": "moonshotai/kimi-k3.1-pro",
+     "title": "MoonshotAI: Kimi K3.1 Pro",
+     "url": "https://openrouter.ai/models/moonshotai/kimi-k3.1-pro",
+     "from": {
+      "prompt": 0.2403,
+      "completion": 8.4023,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.253,
+      "completion": 8.8,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "reflection/beam-1.0-501b-a23b",
+     "title": "Reflection: Beam 1.0 501B A23B",
+     "url": "https://openrouter.ai/models/reflection/beam-1.0-501b-a23b",
+     "from": {
+      "prompt": 0.25,
+      "completion": 1.0,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.3,
+      "completion": 1.0,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4-flash-0731",
+     "title": "DeepSeek: DeepSeek V4 Flash 0731",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4-flash-0731",
+     "from": {
+      "prompt": 0.0456,
+      "completion": 0.3,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.0456,
+      "completion": 0.27,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "z-ai/glm-5.2",
+     "title": "Z.ai: GLM 5.2",
+     "url": "https://openrouter.ai/models/z-ai/glm-5.2",
+     "from": {
+      "prompt": 0.62,
+      "completion": 2.42,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.007,
+      "completion": 6.8,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "nvidia/nemotron-3-ultra-550b-a55b",
+     "title": "NVIDIA: Nemotron 3 Ultra",
+     "url": "https://openrouter.ai/models/nvidia/nemotron-3-ultra-550b-a55b",
+     "from": {
+      "prompt": 0.5,
+      "completion": 2.2,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.5,
+      "completion": 2.15,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "~moonshotai/kimi-latest",
+     "title": "MoonshotAI: Kimi Latest",
+     "url": "https://openrouter.ai/models/~moonshotai/kimi-latest",
+     "from": {
+      "prompt": 0.1824,
+      "completion": 11.0055,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.1453,
+      "completion": 12.2894,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4-pro",
+     "title": "DeepSeek: DeepSeek V4 Pro 0423",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4-pro",
+     "from": {
+      "prompt": 0.3703,
+      "completion": 1.5791,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.89,
+      "completion": 1.5069,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "openai/gpt-oss-20b",
+     "title": "OpenAI: gpt-oss-20b",
+     "url": "https://openrouter.ai/models/openai/gpt-oss-20b",
+     "from": {
+      "prompt": 0.03,
+      "completion": 0.13,
+      "ctx": 131072
+     },
+     "to": {
+      "prompt": 0.075,
+      "completion": 0.3,
+      "ctx": 131072
+     }
+    },
+    {
+     "id": "deepseek/deepseek-r1-0528",
+     "title": "DeepSeek: R1 0528",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-r1-0528",
+     "from": {
+      "prompt": 0.571,
+      "completion": 2.286,
+      "ctx": 163840
+     },
+     "to": {
+      "prompt": 0.5,
+      "completion": 2.18,
+      "ctx": 163840
+     }
+    }
+   ],
+   "gone": [
+    {
+     "id": "moonshotai/kimi-k2",
+     "title": "MoonshotAI: Kimi K2 0711",
+     "url": "https://openrouter.ai/models/moonshotai/kimi-k2"
+    }
+   ]
+  },
+  "mcp": {
+   "new": [],
+   "changed": [],
+   "gone": []
+  },
+  "hf": {
+   "new": [],
+   "changed": [
+    {
+     "id": "2611.27112",
+     "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+     "url": "https://huggingface.co/papers/2611.27112",
+     "from": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-11-20"
+     },
+     "to": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-11-20"
+     }
+    },
+    {
+     "id": "2611.30494",
+     "title": "Revisiting LLMs as Context Engineers",
+     "url": "https://huggingface.co/papers/2611.30494",
+     "from": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-11-23"
+     },
+     "to": {
+      "up": null,
+      "cm": 5,
+      "pub": "2026-11-23"
+     }
+    },
+    {
+     "id": "2611.34232",
+     "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+     "url": "https://huggingface.co/papers/2611.34232",
+     "from": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-11-25"
+     },
+     "to": {
+      "up": null,
+      "cm": 4,
+      "pub": "2026-11-25"
+     }
+    },
+    {
+     "id": "2611.32993",
+     "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
+     "url": "https://huggingface.co/papers/2611.32993",
+     "from": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-11-24"
+     },
+     "to": {
+      "up": null,
+      "cm": 4,
+      "pub": "2026-11-24"
+     }
+    },
+    {
+     "id": "2611.34051",
+     "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+     "url": "https://huggingface.co/papers/2611.34051",
+     "from": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-11-25"
+     },
+     "to": {
+      "up": null,
+      "cm": 4,
+      "pub": "2026-11-25"
+     }
+    }
+   ],
+   "gone": []
+  },
+  "hn": {
+   "new": [
+    {
+     "id": "50676390",
+     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "meta": {
+      "score": 935,
+      "comments": 360
+     }
+    },
+    {
+     "id": "50676752",
+     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "meta": {
+      "score": 279,
+      "comments": 89
+     }
+    },
+    {
+     "id": "50680411",
+     "title": "Show HN: Pippin – Message your agents from any device",
+     "url": "https://pippin.chat",
+     "meta": {
+      "score": 29,
+      "comments": 19
+     }
+    },
+    {
+     "id": "50677861",
+     "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+     "url": "https://github.com/RiccardoSottini/AffrescoUI",
+     "meta": {
+      "score": 113,
+      "comments": 85
+     }
+    }
+   ],
+   "changed": [],
+   "gone": []
+  }
+ },
+ "counts": {
+  "openrouter": {
+   "new": 0,
+   "changed": 9,
+   "gone": 1,
+   "total": 475
+  },
+  "mcp": {
+   "new": 0,
+   "changed": 0,
+   "gone": 0,
+   "total": 184
+  },
+  "hf": {
+   "new": 0,
+   "changed": 5,
+   "gone": 0,
+   "total": 40
+  },
+  "hn": {
+   "new": 4,
+   "changed": 0,
+   "gone": 0,
+   "total": 4
+  }
+ }
+}

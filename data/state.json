@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:36:35+08:00",
+ "updated": "2026-11-29T11:33:21+08:00",
  "sources": {
   "openrouter": {
    "inclusionai/lingsante-3.1-air-vl": {
@@ -420,8 +420,8 @@
     "title": "MoonshotAI: Kimi K3.1 Pro",
     "url": "https://openrouter.ai/models/moonshotai/kimi-k3.1-pro",
     "meta": {
-     "prompt": 0.2403,
-     "completion": 8.4023,
+     "prompt": 0.253,
+     "completion": 8.8,
      "ctx": 1048576
     }
    },
@@ -483,7 +483,7 @@
     "title": "Reflection: Beam 1.0 501B A23B",
     "url": "https://openrouter.ai/models/reflection/beam-1.0-501b-a23b",
     "meta": {
-     "prompt": 0.25,
+     "prompt": 0.3,
      "completion": 1.0,
      "ctx": 1048576
     }
@@ -1483,7 +1483,7 @@
     "url": "https://openrouter.ai/models/deepseek/deepseek-v4-flash-0731",
     "meta": {
      "prompt": 0.0456,
-     "completion": 0.3,
+     "completion": 0.27,
      "ctx": 1048576
     }
    },
@@ -1833,8 +1833,8 @@
     "title": "Z.ai: GLM 5.2",
     "url": "https://openrouter.ai/models/z-ai/glm-5.2",
     "meta": {
-     "prompt": 0.62,
-     "completion": 2.42,
+     "prompt": 0.007,
+     "completion": 6.8,
      "ctx": 1048576
     }
    },
@@ -1897,7 +1897,7 @@
     "url": "https://openrouter.ai/models/nvidia/nemotron-3-ultra-550b-a55b",
     "meta": {
      "prompt": 0.5,
-     "completion": 2.2,
+     "completion": 2.15,
      "ctx": 262144
     }
    },
@@ -2112,8 +2112,8 @@
     "title": "MoonshotAI: Kimi Latest",
     "url": "https://openrouter.ai/models/~moonshotai/kimi-latest",
     "meta": {
-     "prompt": 0.1824,
-     "completion": 11.0055,
+     "prompt": 0.1453,
+     "completion": 12.2894,
      "ctx": 1048576
     }
    },
@@ -2211,8 +2211,8 @@
     "title": "DeepSeek: DeepSeek V4 Pro 0423",
     "url": "https://openrouter.ai/models/deepseek/deepseek-v4-pro",
     "meta": {
-     "prompt": 0.3703,
-     "completion": 1.5791,
+     "prompt": 0.89,
+     "completion": 1.5069,
      "ctx": 1048576
     }
    },
@@ -3327,8 +3327,8 @@
     "title": "OpenAI: gpt-oss-20b",
     "url": "https://openrouter.ai/models/openai/gpt-oss-20b",
     "meta": {
-     "prompt": 0.03,
-     "completion": 0.13,
+     "prompt": 0.075,
+     "completion": 0.3,
      "ctx": 131072
     }
    },
@@ -3449,15 +3449,6 @@
      "ctx": 262144
     }
    },
-   "moonshotai/kimi-k2": {
-    "title": "MoonshotAI: Kimi K2 0711",
-    "url": "https://openrouter.ai/models/moonshotai/kimi-k2",
-    "meta": {
-     "prompt": 0.57,
-     "completion": 2.3,
-     "ctx": 131072
-    }
-   },
    "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
     "title": "Venice: Uncensored",
     "url": "https://openrouter.ai/models/cognitivecomputations/dolphin-mistral-24b-venice-edition",
@@ -3561,8 +3552,8 @@
     "title": "DeepSeek: R1 0528",
     "url": "https://openrouter.ai/models/deepseek/deepseek-r1-0528",
     "meta": {
-     "prompt": 0.571,
-     "completion": 2.286,
+     "prompt": 0.5,
+     "completion": 2.18,
      "ctx": 163840
     }
    },
@@ -5794,7 +5785,7 @@
     "url": "https://huggingface.co/papers/2611.27112",
     "meta": {
      "up": null,
-     "cm": 2,
+     "cm": 3,
      "pub": "2026-11-20"
     }
    },
@@ -5803,7 +5794,7 @@
     "url": "https://huggingface.co/papers/2611.30494",
     "meta": {
      "up": null,
-     "cm": 2,
+     "cm": 5,
      "pub": "2026-11-23"
     }
    },
@@ -5893,7 +5884,7 @@
     "url": "https://huggingface.co/papers/2611.34232",
     "meta": {
      "up": null,
-     "cm": 3,
+     "cm": 4,
      "pub": "2026-11-25"
     }
    },
@@ -5911,7 +5902,7 @@
     "url": "https://huggingface.co/papers/2611.32993",
     "meta": {
      "up": null,
-     "cm": 2,
+     "cm": 4,
      "pub": "2026-11-24"
     }
    },
@@ -5956,7 +5947,7 @@
     "url": "https://huggingface.co/papers/2611.34051",
     "meta": {
      "up": null,
-     "cm": 3,
+     "cm": 4,
      "pub": "2026-11-25"
     }
    },
@@ -6124,92 +6115,36 @@
    }
   },
   "hn": {
-   "50643158": {
-    "title": "GPT 6.2 Astra Solves a Historical Mystery",
-    "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+   "50676390": {
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
     "meta": {
-     "score": 373,
-     "comments": 235
+     "score": 935,
+     "comments": 360
     }
    },
-   "50674489": {
-    "title": "Claude silently added rules to ignore users skintone preferences in our app",
-    "url": "https://twitter.com/jakozloski/status/2126281598517576049",
+   "50676752": {
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
     "meta": {
-     "score": 8,
-     "comments": 0
+     "score": 279,
+     "comments": 89
     }
    },
-   "50671275": {
-    "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-    "url": "https://github.com/skeeto/prospero",
+   "50680411": {
+    "title": "Show HN: Pippin – Message your agents from any device",
+    "url": "https://pippin.chat",
     "meta": {
-     "score": 47,
-     "comments": 9
+     "score": 29,
+     "comments": 19
     }
    },
-   "50669673": {
-    "title": "Show HN: DragDropMath – Learn math by feel",
-    "url": "https://dragdropmath.com/",
+   "50677861": {
+    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "url": "https://github.com/RiccardoSottini/AffrescoUI",
     "meta": {
-     "score": 115,
-     "comments": 33
-    }
-   },
-   "50673521": {
-    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-    "meta": {
-     "score": 109,
-     "comments": 83
-    }
-   },
-   "50671651": {
-    "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-    "url": "https://sessiongraph.ai/",
-    "meta": {
-     "score": 39,
-     "comments": 17
-    }
-   },
-   "50664325": {
-    "title": "Claude sabotaging ML research tasks?",
-    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-    "meta": {
-     "score": 647,
-     "comments": 298
-    }
-   },
-   "50662933": {
-    "title": "\"What's Claude's fursona?\" and other questions",
-    "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-    "meta": {
-     "score": 189,
-     "comments": 179
-    }
-   },
-   "50670443": {
-    "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-    "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
-    "meta": {
-     "score": 50,
-     "comments": 11
-    }
-   },
-   "50663595": {
-    "title": "Group chat where your AI talks behind your back",
-    "url": "https://construct22.com/",
-    "meta": {
-     "score": 692,
-     "comments": 286
-    }
-   },
-   "50660180": {
-    "title": "AI made self-hosting fun again",
-    "url": "https://janlukas.blog/posts/ai-self-hosting",
-    "meta": {
-     "score": 1107,
-     "comments": 509
+     "score": 113,
+     "comments": 85
     }
    }
   }
