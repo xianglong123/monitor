@@ -1,0 +1,852 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T06:00:22+08:00",
+ "baseline": false,
+ "sources": {
+  "openrouter": {
+   "new": [
+    {
+     "id": "minimax/minimax-m4",
+     "title": "MiniMax: MiniMax M4",
+     "url": "https://openrouter.ai/models/minimax/minimax-m4",
+     "meta": {
+      "prompt": 0.8,
+      "completion": 3.1,
+      "ctx": 1000000
+     }
+    },
+    {
+     "id": "~recursive/flint-latest:free",
+     "title": "Recursive: Flint Latest (free)",
+     "url": "https://openrouter.ai/models/~recursive/flint-latest",
+     "meta": {
+      "prompt": 0.0,
+      "completion": 0.0,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "recursive/flint-v1.1:free",
+     "title": "Recursive: Flint 1.1 (free)",
+     "url": "https://openrouter.ai/models/recursive/flint-v1.1",
+     "meta": {
+      "prompt": 0.0,
+      "completion": 0.0,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "particle-ai/particle-1:free",
+     "title": "Particle AI: Particle-1 (free)",
+     "url": "https://openrouter.ai/models/particle-ai/particle-1",
+     "meta": {
+      "prompt": 0.0,
+      "completion": 0.0,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+     "title": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1017",
+     "meta": {
+      "prompt": 0.3,
+      "completion": 1.2,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "~deepseek/deepseek-flash-latest:tee",
+     "title": "DeepSeek: DeepSeek Flash Latest (TEE)",
+     "url": "https://openrouter.ai/models/~deepseek/deepseek-flash-latest",
+     "meta": {
+      "prompt": 0.3,
+      "completion": 1.2,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "~z-ai/glm-flash-latest:tee",
+     "title": "Z.ai: GLM Flash Latest (TEE)",
+     "url": "https://openrouter.ai/models/~z-ai/glm-flash-latest",
+     "meta": {
+      "prompt": 0.08,
+      "completion": 0.5,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "z-ai/glm-5.3-flash:tee",
+     "title": "Z.ai: GLM 5.3 Flash (TEE)",
+     "url": "https://openrouter.ai/models/z-ai/glm-5.3-flash",
+     "meta": {
+      "prompt": 0.08,
+      "completion": 0.5,
+      "ctx": 1048576
+     }
+    }
+   ],
+   "changed": [
+    {
+     "id": "stepfun/step-5",
+     "title": "StepFun: Step 5",
+     "url": "https://openrouter.ai/models/stepfun/step-5",
+     "from": {
+      "prompt": 1.0,
+      "completion": 2.7,
+      "ctx": 1000000
+     },
+     "to": {
+      "prompt": 1.0,
+      "completion": 2.7,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "reflection/beam-1.0-501b-a23b",
+     "title": "Reflection: Beam 1.0 501B A23B",
+     "url": "https://openrouter.ai/models/reflection/beam-1.0-501b-a23b",
+     "from": {
+      "prompt": 0.25,
+      "completion": 1.0,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.3,
+      "completion": 1.0,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "~deepseek/deepseek-pro-latest",
+     "title": "DeepSeek: DeepSeek Pro Latest",
+     "url": "https://openrouter.ai/models/~deepseek/deepseek-pro-latest",
+     "from": {
+      "prompt": 0.0999,
+      "completion": 4.4,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.1188,
+      "completion": 4.4,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash",
+     "title": "DeepSeek: DeepSeek V4.1 Flash",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash",
+     "from": {
+      "prompt": 0.051,
+      "completion": 0.48,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.0505,
+      "completion": 0.48,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "z-ai/glm-5.3",
+     "title": "Z.ai: GLM 5.3",
+     "url": "https://openrouter.ai/models/z-ai/glm-5.3",
+     "from": {
+      "prompt": 0.0699,
+      "completion": 1.4,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.0697,
+      "completion": 1.4,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4-pro-0813",
+     "title": "DeepSeek: DeepSeek V4 Pro 0813",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4-pro-0813",
+     "from": {
+      "prompt": 0.275,
+      "completion": 4.3,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.1188,
+      "completion": 4.4,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "nvidia/nemotron-3.5-lightning",
+     "title": "NVIDIA: Nemotron 3.5 Lightning",
+     "url": "https://openrouter.ai/models/nvidia/nemotron-3.5-lightning",
+     "from": {
+      "prompt": 0.05,
+      "completion": 0.16,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.06,
+      "completion": 0.16,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "sakana/sakana-namazu",
+     "title": "Sakana: Sakana Namazu",
+     "url": "https://openrouter.ai/models/sakana/sakana-namazu",
+     "from": {
+      "prompt": 0.95,
+      "completion": 4.0,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 1.9,
+      "completion": 6.0,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "~deepseek/deepseek-v4-flash-latest",
+     "title": "DeepSeek: DeepSeek V4 Flash Latest",
+     "url": "https://openrouter.ai/models/~deepseek/deepseek-v4-flash-latest",
+     "from": {
+      "prompt": 0.0453,
+      "completion": 0.136,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.0449,
+      "completion": 0.1346,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4-flash-0731",
+     "title": "DeepSeek: DeepSeek V4 Flash 0731",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4-flash-0731",
+     "from": {
+      "prompt": 0.0456,
+      "completion": 0.27,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.13,
+      "completion": 0.23,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "qwen/qwen3.6-27b",
+     "title": "Qwen: Qwen3.6 27B",
+     "url": "https://openrouter.ai/models/qwen/qwen3.6-27b",
+     "from": {
+      "prompt": 0.32,
+      "completion": 3.2,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.25,
+      "completion": 2.0,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4-pro",
+     "title": "DeepSeek: DeepSeek V4 Pro 0423",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4-pro",
+     "from": {
+      "prompt": 0.7522,
+      "completion": 1.5028,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.644,
+      "completion": 1.5792,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4-flash",
+     "title": "DeepSeek: DeepSeek V4 Flash 0423",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4-flash",
+     "from": {
+      "prompt": 0.12,
+      "completion": 0.17,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.09,
+      "completion": 0.18,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "google/gemma-4-26b-a4b-it",
+     "title": "Google: Gemma 4 26B A4B ",
+     "url": "https://openrouter.ai/models/google/gemma-4-26b-a4b-it",
+     "from": {
+      "prompt": 0.09,
+      "completion": 0.3,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.0765,
+      "completion": 0.255,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "moonshotai/kimi-k2.5",
+     "title": "MoonshotAI: Kimi K2.5",
+     "url": "https://openrouter.ai/models/moonshotai/kimi-k2.5",
+     "from": {
+      "prompt": 0.6,
+      "completion": 3.0,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.5,
+      "completion": 2.5,
+      "ctx": 262144
+     }
+    }
+   ],
+   "gone": [
+    {
+     "id": "recursive/flint-v1.0:free",
+     "title": "Recursive: Flint (free)",
+     "url": "https://openrouter.ai/models/recursive/flint-v1.0"
+    },
+    {
+     "id": "stepfun/step-5-preview",
+     "title": "StepFun: Step 5 Preview",
+     "url": "https://openrouter.ai/models/stepfun/step-5-preview"
+    },
+    {
+     "id": "upstage/solar-mini4",
+     "title": "Upstage: Solar Mini 4",
+     "url": "https://openrouter.ai/models/upstage/solar-mini4"
+    },
+    {
+     "id": "moonshotai/kimi-k2-0905",
+     "title": "MoonshotAI: Kimi K2 0905",
+     "url": "https://openrouter.ai/models/moonshotai/kimi-k2-0905"
+    },
+    {
+     "id": "tngtech/deepseek-r1t2-chimera",
+     "title": "TNG: DeepSeek R1T2 Chimera",
+     "url": "https://openrouter.ai/models/tngtech/deepseek-r1t2-chimera"
+    }
+   ]
+  },
+  "mcp": {
+   "new": [
+    {
+     "id": "ad.spiral/spiral",
+     "title": "Spiral",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ad.spiral/spiral",
+     "meta": {
+      "desc": "Research competitor ads, spot creative trends, and generate ads for your app.",
+      "version": "1.0.0"
+     }
+    },
+    {
+     "id": "ai.1club/admin",
+     "title": "1club admin",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1club/admin",
+     "meta": {
+      "desc": "Manage a 1club gym or club: classes, bookings, members, plans, payments and website.",
+      "version": "1.0.0"
+     }
+    }
+   ],
+   "changed": [],
+   "gone": []
+  },
+  "hf": {
+   "new": [
+    {
+     "id": "2612.03183",
+     "title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
+     "url": "https://huggingface.co/papers/2612.03183",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2612.03329",
+     "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+     "url": "https://huggingface.co/papers/2612.03329",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2609.30719",
+     "title": "Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models",
+     "url": "https://huggingface.co/papers/2609.30719",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-01"
+     }
+    },
+    {
+     "id": "2612.04174",
+     "title": "Fast and Adaptive Visual Memory for Video and World Models",
+     "url": "https://huggingface.co/papers/2612.04174",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2611.41874",
+     "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+     "url": "https://huggingface.co/papers/2611.41874",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-30"
+     }
+    },
+    {
+     "id": "2612.04274",
+     "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+     "url": "https://huggingface.co/papers/2612.04274",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2611.33257",
+     "title": "SWGDN: Improving Gated Delta Networks with Sliding-Window Attention",
+     "url": "https://huggingface.co/papers/2611.33257",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-11-30"
+     }
+    },
+    {
+     "id": "2612.02208",
+     "title": "GovernRAG: Governance of Retrieval and Response Generation",
+     "url": "https://huggingface.co/papers/2612.02208",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-01"
+     }
+    },
+    {
+     "id": "2612.01612",
+     "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
+     "url": "https://huggingface.co/papers/2612.01612",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-01"
+     }
+    },
+    {
+     "id": "2611.36547",
+     "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
+     "url": "https://huggingface.co/papers/2611.36547",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-26"
+     }
+    },
+    {
+     "id": "2612.02878",
+     "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
+     "url": "https://huggingface.co/papers/2612.02878",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-01"
+     }
+    },
+    {
+     "id": "2612.01618",
+     "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+     "url": "https://huggingface.co/papers/2612.01618",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-01"
+     }
+    },
+    {
+     "id": "2612.02459",
+     "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+     "url": "https://huggingface.co/papers/2612.02459",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-10-30"
+     }
+    },
+    {
+     "id": "2612.00140",
+     "title": "World Turing Machine: Learning Read-Write Memory for 3D Worlds",
+     "url": "https://huggingface.co/papers/2612.00140",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-30"
+     }
+    },
+    {
+     "id": "2612.04204",
+     "title": "CORO-V: Consistent Orientations of Multiple Objects in Video",
+     "url": "https://huggingface.co/papers/2612.04204",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2611.39516",
+     "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
+     "url": "https://huggingface.co/papers/2611.39516",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-29"
+     }
+    },
+    {
+     "id": "2612.02623",
+     "title": "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation",
+     "url": "https://huggingface.co/papers/2612.02623",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-01"
+     }
+    },
+    {
+     "id": "2611.37479",
+     "title": "Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation",
+     "url": "https://huggingface.co/papers/2611.37479",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-27"
+     }
+    },
+    {
+     "id": "2612.02018",
+     "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+     "url": "https://huggingface.co/papers/2612.02018",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-01"
+     }
+    },
+    {
+     "id": "2612.03790",
+     "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
+     "url": "https://huggingface.co/papers/2612.03790",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2611.35460",
+     "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
+     "url": "https://huggingface.co/papers/2611.35460",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-26"
+     }
+    },
+    {
+     "id": "2612.00098",
+     "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
+     "url": "https://huggingface.co/papers/2612.00098",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-30"
+     }
+    },
+    {
+     "id": "2612.04228",
+     "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+     "url": "https://huggingface.co/papers/2612.04228",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2612.03522",
+     "title": "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models",
+     "url": "https://huggingface.co/papers/2612.03522",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2612.04362",
+     "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+     "url": "https://huggingface.co/papers/2612.04362",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2612.01173",
+     "title": "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video",
+     "url": "https://huggingface.co/papers/2612.01173",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-01"
+     }
+    },
+    {
+     "id": "2612.03722",
+     "title": "Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos",
+     "url": "https://huggingface.co/papers/2612.03722",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2611.32828",
+     "title": "SAVERA: Bridging Frozen Vision and Language Models via Sparse Alignment and Visual Evidence Reuse",
+     "url": "https://huggingface.co/papers/2611.32828",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-24"
+     }
+    },
+    {
+     "id": "2612.02421",
+     "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+     "url": "https://huggingface.co/papers/2612.02421",
+     "meta": {
+      "up": null,
+      "cm": 5,
+      "pub": "2026-12-01"
+     }
+    },
+    {
+     "id": "2612.03065",
+     "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+     "url": "https://huggingface.co/papers/2612.03065",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2612.04354",
+     "title": "Rover: Interaction-Preserving Video Reshooting",
+     "url": "https://huggingface.co/papers/2612.04354",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2611.39279",
+     "title": "EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation",
+     "url": "https://huggingface.co/papers/2611.39279",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-29"
+     }
+    },
+    {
+     "id": "2612.04349",
+     "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+     "url": "https://huggingface.co/papers/2612.04349",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2612.04177",
+     "title": "JeVLM: System 1.5 Made Easy for VLMs",
+     "url": "https://huggingface.co/papers/2612.04177",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2612.02632",
+     "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
+     "url": "https://huggingface.co/papers/2612.02632",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-01"
+     }
+    },
+    {
+     "id": "2612.02942",
+     "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
+     "url": "https://huggingface.co/papers/2612.02942",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2612.04257",
+     "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+     "url": "https://huggingface.co/papers/2612.04257",
+     "meta": {
+      "up": null,
+      "cm": 0,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2611.41860",
+     "title": "Do AI Assistants Fetch Empty Pages More? A Pre-Specified Log Study of ChatGPT-User Fetches, Referred Visits and Index Crawls on a Long-Tail Site",
+     "url": "https://huggingface.co/papers/2611.41860",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-30"
+     }
+    },
+    {
+     "id": "2612.04359",
+     "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+     "url": "https://huggingface.co/papers/2612.04359",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2612.03230",
+     "title": "STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification",
+     "url": "https://huggingface.co/papers/2612.03230",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    }
+   ],
+   "changed": [],
+   "gone": []
+  },
+  "hn": {
+   "new": [
+    {
+     "id": "50752383",
+     "title": "Redmond WA Police secretly implemented AI mass surveillance",
+     "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+     "meta": {
+      "score": 62,
+      "comments": 30
+     }
+    },
+    {
+     "id": "50736151",
+     "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+     "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+     "meta": {
+      "score": 103,
+      "comments": 67
+     }
+    },
+    {
+     "id": "50740535",
+     "title": "Agent harnesses need their eBPF",
+     "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+     "meta": {
+      "score": 278,
+      "comments": 80
+     }
+    },
+    {
+     "id": "50736464",
+     "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+     "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+     "meta": {
+      "score": 978,
+      "comments": 223
+     }
+    },
+    {
+     "id": "50751091",
+     "title": "7-OH-mitragynine: the \"gas station heroin\"",
+     "url": "https://psychotechnology.substack.com/p/7-oh-mitragynine-the-gas-station",
+     "meta": {
+      "score": 14,
+      "comments": 1
+     }
+    }
+   ],
+   "changed": [],
+   "gone": []
+  }
+ },
+ "counts": {
+  "openrouter": {
+   "new": 8,
+   "changed": 15,
+   "gone": 5,
+   "total": 468
+  },
+  "mcp": {
+   "new": 2,
+   "changed": 0,
+   "gone": 0,
+   "total": 184
+  },
+  "hf": {
+   "new": 40,
+   "changed": 0,
+   "gone": 0,
+   "total": 40
+  },
+  "hn": {
+   "new": 5,
+   "changed": 0,
+   "gone": 0,
+   "total": 5
+  }
+ }
+}
