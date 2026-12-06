@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:07:55+08:00",
+ "updated": "2026-12-06T11:44:25+08:00",
  "sources": {
   "openrouter": {
    "stealth/tinsel-alpha": {
@@ -565,7 +565,7 @@
     "url": "https://openrouter.ai/models/moonshotai/kimi-k3.1-pro",
     "meta": {
      "prompt": 0.253,
-     "completion": 8.8,
+     "completion": 8.1,
      "ctx": 1048576
     }
    },
@@ -1590,8 +1590,8 @@
     "title": "DeepSeek: DeepSeek V4 Flash 0731",
     "url": "https://openrouter.ai/models/deepseek/deepseek-v4-flash-0731",
     "meta": {
-     "prompt": 0.0458,
-     "completion": 0.27,
+     "prompt": 0.06,
+     "completion": 0.18,
      "ctx": 1048576
     }
    },
@@ -2247,8 +2247,8 @@
     "title": "Qwen: Qwen3.6 35B A3B",
     "url": "https://openrouter.ai/models/qwen/qwen3.6-35b-a3b",
     "meta": {
-     "prompt": 0.11,
-     "completion": 0.824,
+     "prompt": 0.107,
+     "completion": 0.805,
      "ctx": 262144
     }
    },
@@ -2301,8 +2301,8 @@
     "title": "DeepSeek: DeepSeek V4 Pro 0423",
     "url": "https://openrouter.ai/models/deepseek/deepseek-v4-pro",
     "meta": {
-     "prompt": 0.5038,
-     "completion": 1.5851,
+     "prompt": 0.89,
+     "completion": 1.5069,
      "ctx": 1048576
     }
    },
@@ -2562,8 +2562,8 @@
     "title": "Qwen: Qwen3.5-9B",
     "url": "https://openrouter.ai/models/qwen/qwen3.5-9b",
     "meta": {
-     "prompt": 0.083,
-     "completion": 0.122,
+     "prompt": 0.085,
+     "completion": 0.125,
      "ctx": 262144
     }
    },
@@ -2925,15 +2925,6 @@
      "prompt": 0.875,
      "completion": 7.0,
      "ctx": 400000
-    }
-   },
-   "mistralai/devstral-2512": {
-    "title": "Mistral: Devstral 2 2512",
-    "url": "https://openrouter.ai/models/mistralai/devstral-2512",
-    "meta": {
-     "prompt": 0.4,
-     "completion": 2.0,
-     "ctx": 262144
     }
    },
    "relace/relace-search": {
@@ -3390,8 +3381,8 @@
     "title": "OpenAI: gpt-oss-20b",
     "url": "https://openrouter.ai/models/openai/gpt-oss-20b",
     "meta": {
-     "prompt": 0.17,
-     "completion": 0.36,
+     "prompt": 0.03,
+     "completion": 0.13,
      "ctx": 131072
     }
    },
@@ -3818,15 +3809,6 @@
      "ctx": 128000
     }
    },
-   "mistralai/mistral-saba": {
-    "title": "Mistral: Saba",
-    "url": "https://openrouter.ai/models/mistralai/mistral-saba",
-    "meta": {
-     "prompt": 0.2,
-     "completion": 0.6,
-     "ctx": 32768
-    }
-   },
    "aion-labs/aion-rp-llama-3.1-8b": {
     "title": "AionLabs: Aion-RP 1.0 (8B)",
     "url": "https://openrouter.ai/models/aion-labs/aion-rp-llama-3.1-8b",
@@ -3885,8 +3867,8 @@
     "title": "DeepSeek: DeepSeek V3",
     "url": "https://openrouter.ai/models/deepseek/deepseek-chat",
     "meta": {
-     "prompt": 0.2574,
-     "completion": 1.0287,
+     "prompt": 0.32,
+     "completion": 0.89,
      "ctx": 163840
     }
    },
@@ -3942,15 +3924,6 @@
      "prompt": 2.5,
      "completion": 10.0,
      "ctx": 128000
-    }
-   },
-   "mistralai/mistral-large-2407": {
-    "title": "Mistral Large 2407",
-    "url": "https://openrouter.ai/models/mistralai/mistral-large-2407",
-    "meta": {
-     "prompt": 2.0,
-     "completion": 6.0,
-     "ctx": 131072
     }
    },
    "qwen/qwen-2.5-coder-32b-instruct": {
@@ -4115,42 +4088,6 @@
      "ctx": 128000
     }
    },
-   "mistralai/mixtral-8x22b-instruct": {
-    "title": "Mistral: Mixtral 8x22B Instruct",
-    "url": "https://openrouter.ai/models/mistralai/mixtral-8x22b-instruct",
-    "meta": {
-     "prompt": 2.0,
-     "completion": 6.0,
-     "ctx": 65536
-    }
-   },
-   "mistralai/mistral-large": {
-    "title": "Mistral Large",
-    "url": "https://openrouter.ai/models/mistralai/mistral-large",
-    "meta": {
-     "prompt": 2.0,
-     "completion": 6.0,
-     "ctx": 128000
-    }
-   },
-   "openai/gpt-3.5-turbo-0613": {
-    "title": "OpenAI: GPT-3.5 Turbo (older v0613)",
-    "url": "https://openrouter.ai/models/openai/gpt-3.5-turbo-0613",
-    "meta": {
-     "prompt": 1.0,
-     "completion": 2.0,
-     "ctx": 4095
-    }
-   },
-   "openai/gpt-3.5-turbo-16k": {
-    "title": "OpenAI: GPT-3.5 Turbo 16k",
-    "url": "https://openrouter.ai/models/openai/gpt-3.5-turbo-16k",
-    "meta": {
-     "prompt": 3.0,
-     "completion": 4.0,
-     "ctx": 16385
-    }
-   },
    "gryphe/mythomax-l2-13b": {
     "title": "MythoMax 13B",
     "url": "https://openrouter.ai/models/gryphe/mythomax-l2-13b",
@@ -4158,15 +4095,6 @@
      "prompt": 0.08,
      "completion": 0.11,
      "ctx": 4096
-    }
-   },
-   "openai/gpt-4": {
-    "title": "OpenAI: GPT-4",
-    "url": "https://openrouter.ai/models/openai/gpt-4",
-    "meta": {
-     "prompt": 30.0,
-     "completion": 60.0,
-     "ctx": 8191
     }
    },
    "openrouter/auto": {
@@ -4836,6 +4764,14 @@
      "version": "1.5.0"
     }
    },
+   "ai.7gems/public-records": {
+    "title": "7gems Property Records",
+    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.7gems/public-records",
+    "meta": {
+     "desc": "US property records by address, from county sources and licensed third-party providers.",
+     "version": "1.0.0"
+    }
+   },
    "ai.a1lane/a1lane": {
     "title": "A1 Lane",
     "url": "https://github.com/a1lane/a1lane-mcp",
@@ -5018,6 +4954,14 @@
     "meta": {
      "desc": "Buy ChatGPT, Google AI Mode and Gravity ads from one prepaid balance, with scoped keys.",
      "version": "0.1.0"
+    }
+   },
+   "ai.adneuron/ads": {
+    "title": "Adneuron",
+    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.adneuron/ads",
+    "meta": {
+     "desc": "Run Google, Meta, Amazon, LinkedIn and TikTok Ads from your AI assistant. You approve every change.",
+     "version": "1.0.0"
     }
    },
    "ai.adoraads/beauty": {
@@ -5731,7 +5675,7 @@
     "url": "https://huggingface.co/papers/2612.04936",
     "meta": {
      "up": null,
-     "cm": 1,
+     "cm": 2,
      "pub": "2026-12-03"
     }
    },
@@ -5767,7 +5711,7 @@
     "url": "https://huggingface.co/papers/2612.06207",
     "meta": {
      "up": null,
-     "cm": 2,
+     "cm": 4,
      "pub": "2026-12-03"
     }
    },
@@ -5785,7 +5729,7 @@
     "url": "https://huggingface.co/papers/2612.02295",
     "meta": {
      "up": null,
-     "cm": 1,
+     "cm": 2,
      "pub": "2026-11-30"
     }
    },
@@ -5821,7 +5765,7 @@
     "url": "https://huggingface.co/papers/2612.06161",
     "meta": {
      "up": null,
-     "cm": 1,
+     "cm": 2,
      "pub": "2026-12-03"
     }
    },
@@ -5893,7 +5837,7 @@
     "url": "https://huggingface.co/papers/2612.05810",
     "meta": {
      "up": null,
-     "cm": 1,
+     "cm": 2,
      "pub": "2026-12-03"
     }
    },
@@ -5911,7 +5855,7 @@
     "url": "https://huggingface.co/papers/2612.04520",
     "meta": {
      "up": null,
-     "cm": 1,
+     "cm": 2,
      "pub": "2026-12-02"
     }
    },
@@ -5956,7 +5900,7 @@
     "url": "https://huggingface.co/papers/2612.06254",
     "meta": {
      "up": null,
-     "cm": 1,
+     "cm": 2,
      "pub": "2026-12-03"
     }
    },
@@ -5974,7 +5918,7 @@
     "url": "https://huggingface.co/papers/2612.06090",
     "meta": {
      "up": null,
-     "cm": 1,
+     "cm": 2,
      "pub": "2026-12-03"
     }
    },
@@ -6001,7 +5945,7 @@
     "url": "https://huggingface.co/papers/2611.40816",
     "meta": {
      "up": null,
-     "cm": 1,
+     "cm": 2,
      "pub": "2026-11-30"
     }
    },
@@ -6010,7 +5954,7 @@
     "url": "https://huggingface.co/papers/2611.40817",
     "meta": {
      "up": null,
-     "cm": 1,
+     "cm": 2,
      "pub": "2026-11-30"
     }
    },
@@ -6028,7 +5972,7 @@
     "url": "https://huggingface.co/papers/2612.05501",
     "meta": {
      "up": null,
-     "cm": 1,
+     "cm": 2,
      "pub": "2026-12-03"
     }
    },
@@ -6055,7 +5999,7 @@
     "url": "https://huggingface.co/papers/2611.28177",
     "meta": {
      "up": null,
-     "cm": 2,
+     "cm": 3,
      "pub": "2026-12-01"
     }
    },
@@ -6064,7 +6008,7 @@
     "url": "https://huggingface.co/papers/2612.06310",
     "meta": {
      "up": null,
-     "cm": 1,
+     "cm": 5,
      "pub": "2026-12-03"
     }
    },
@@ -6073,7 +6017,7 @@
     "url": "https://huggingface.co/papers/2612.06298",
     "meta": {
      "up": null,
-     "cm": 1,
+     "cm": 2,
      "pub": "2026-12-03"
     }
    },
@@ -6088,100 +6032,116 @@
    }
   },
   "hn": {
-   "50768834": {
-    "title": "My OpenAI Dot made a discovery without me asking",
-    "url": "https://echo.ls/dots-cwc/",
+   "50775641": {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
     "meta": {
-     "score": 302,
-     "comments": 128
+     "score": 962,
+     "comments": 688
     }
    },
-   "50769342": {
-    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "50779419": {
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
     "meta": {
-     "score": 103,
+     "score": 157,
+     "comments": 50
+    }
+   },
+   "50778976": {
+    "title": "I gave Claude a $100 drone and some instructions",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "meta": {
+     "score": 70,
+     "comments": 17
+    }
+   },
+   "50780294": {
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "meta": {
+     "score": 10,
+     "comments": 0
+    }
+   },
+   "50774578": {
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "meta": {
+     "score": 345,
+     "comments": 121
+    }
+   },
+   "50779417": {
+    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+    "url": "https://ghollbeck.github.io/claude-coke-blog/",
+    "meta": {
+     "score": 20,
+     "comments": 13
+    }
+   },
+   "50777717": {
+    "title": "All-Attention Transformer",
+    "url": "https://arxiv.org/abs/1907.01470",
+    "meta": {
+     "score": 39,
+     "comments": 8
+    }
+   },
+   "50773867": {
+    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "meta": {
+     "score": 126,
+     "comments": 49
+    }
+   },
+   "50777628": {
+    "title": "Anthropic is not living up to its ideals",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "meta": {
+     "score": 318,
+     "comments": 214
+    }
+   },
+   "50777949": {
+    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "meta": {
+     "score": 169,
      "comments": 62
     }
    },
-   "50762585": {
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "url": "https://an.dywa.ng/ecc.html",
+   "50780151": {
+    "title": "Six Experts on Reclaiming AI for the Public Good",
+    "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
     "meta": {
-     "score": 808,
-     "comments": 575
+     "score": 8,
+     "comments": 1
     }
    },
-   "50767519": {
-    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "50778122": {
+    "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+    "url": "https://d20bench.com",
     "meta": {
-     "score": 111,
-     "comments": 15
+     "score": 26,
+     "comments": 1
     }
    },
-   "50764475": {
-    "title": "Claude still falls for old jailbreak exploits",
-    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "50779966": {
+    "title": "Centralized AI Games, Centralized AI Prizes",
+    "url": "https://www.pond.is/p/centralized-ai-games-centralized",
     "meta": {
-     "score": 324,
-     "comments": 186
-    }
-   },
-   "50757517": {
-    "title": "Intellectual Debt After Generative AI",
-    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-    "meta": {
-     "score": 512,
-     "comments": 360
-    }
-   },
-   "50763084": {
-    "title": "The spectrum between coding and vibe coding",
-    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-    "meta": {
-     "score": 161,
-     "comments": 101
-    }
-   },
-   "50765708": {
-    "title": "C64 3D first person game written in assembly by an LLM",
-    "url": "https://github.com/needlestack/lest-c64",
-    "meta": {
-     "score": 110,
-     "comments": 41
-    }
-   },
-   "50765531": {
-    "title": "Who is accountable for the acts of AI systems?",
-    "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-    "meta": {
-     "score": 47,
-     "comments": 63
-    }
-   },
-   "50760520": {
-    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-    "meta": {
-     "score": 582,
-     "comments": 323
-    }
-   },
-   "50766754": {
-    "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-    "url": "https://offlaneai.com/",
-    "meta": {
-     "score": 29,
-     "comments": 10
-    }
-   },
-   "50769329": {
-    "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
-    "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
-    "meta": {
-     "score": 16,
+     "score": 3,
      "comments": 0
+    }
+   },
+   "50773105": {
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "url": "https://github.com/openai/mcpfs",
+    "meta": {
+     "score": 120,
+     "comments": 58
     }
    }
   }
