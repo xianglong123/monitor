@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T12:05:25+08:00",
+ "baseline": false,
+ "sources": {
+  "openrouter": {
+   "new": [
+    {
+     "id": "baidu/ernie-5.5-flash-preview",
+     "title": "Baidu: ERNIE-5.5-Flash-Preview",
+     "url": "https://openrouter.ai/models/baidu/ernie-5.5-flash-preview",
+     "meta": {
+      "prompt": 0.28,
+      "completion": 1.13,
+      "ctx": 1024000
+     }
+    }
+   ],
+   "changed": [
+    {
+     "id": "~deepseek/deepseek-pro-latest",
+     "title": "DeepSeek: DeepSeek Pro Latest",
+     "url": "https://openrouter.ai/models/~deepseek/deepseek-pro-latest",
+     "from": {
+      "prompt": 0.1307,
+      "completion": 4.4,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.3,
+      "completion": 4.4,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "z-ai/glm-5.3-flash",
+     "title": "Z.ai: GLM 5.3 Flash",
+     "url": "https://openrouter.ai/models/z-ai/glm-5.3-flash",
+     "from": {
+      "prompt": 0.15,
+      "completion": 0.5,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.0356,
+      "completion": 0.0815,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4-pro-0813",
+     "title": "DeepSeek: DeepSeek V4 Pro 0813",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4-pro-0813",
+     "from": {
+      "prompt": 0.1307,
+      "completion": 4.4,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.3,
+      "completion": 4.4,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "openai/gpt-5.6-sol",
+     "title": "OpenAI: GPT-5.6 Sol",
+     "url": "https://openrouter.ai/models/openai/gpt-5.6-sol",
+     "from": {
+      "prompt": 5.0,
+      "completion": 30.0,
+      "ctx": 1050000
+     },
+     "to": {
+      "prompt": 5.5,
+      "completion": 33.0,
+      "ctx": 1050000
+     }
+    },
+    {
+     "id": "qwen/qwen3.6-35b-a3b",
+     "title": "Qwen: Qwen3.6 35B A3B",
+     "url": "https://openrouter.ai/models/qwen/qwen3.6-35b-a3b",
+     "from": {
+      "prompt": 0.107,
+      "completion": 0.805,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.12,
+      "completion": 0.9,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "qwen/qwen3.5-9b",
+     "title": "Qwen: Qwen3.5-9B",
+     "url": "https://openrouter.ai/models/qwen/qwen3.5-9b",
+     "from": {
+      "prompt": 0.085,
+      "completion": 0.125,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.083,
+      "completion": 0.123,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v3.2",
+     "title": "DeepSeek: DeepSeek V3.2",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v3.2",
+     "from": {
+      "prompt": 0.259,
+      "completion": 0.8,
+      "ctx": 163840
+     },
+     "to": {
+      "prompt": 0.28,
+      "completion": 0.42,
+      "ctx": 163840
+     }
+    },
+    {
+     "id": "google/gemma-3-27b-it",
+     "title": "Google: Gemma 3 27B",
+     "url": "https://openrouter.ai/models/google/gemma-3-27b-it",
+     "from": {
+      "prompt": 0.08,
+      "completion": 0.45,
+      "ctx": 131072
+     },
+     "to": {
+      "prompt": 0.08,
+      "completion": 0.16,
+      "ctx": 131072
+     }
+    }
+   ],
+   "gone": [
+    {
+     "id": "baidu/ernie-5.5-flash-preview:free",
+     "title": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+     "url": "https://openrouter.ai/models/baidu/ernie-5.5-flash-preview"
+    }
+   ]
+  },
+  "mcp": {
+   "new": [
+    {
+     "id": "ai.aego/aedis",
+     "title": "Aedis engineering checks",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aego/aedis",
+     "meta": {
+      "desc": "Structural and energy checks (Eurocodes, national rules) with clause-cited audit trails; DRAFTs.",
+      "version": "0.1.0"
+     }
+    }
+   ],
+   "changed": [],
+   "gone": []
+  },
+  "hf": {
+   "new": [
+    {
+     "id": "2612.07628",
+     "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+     "url": "https://huggingface.co/papers/2612.07628",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-04"
+     }
+    },
+    {
+     "id": "2612.05284",
+     "title": "Robots Should Not Start Over",
+     "url": "https://huggingface.co/papers/2612.05284",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-03"
+     }
+    },
+    {
+     "id": "2612.06455",
+     "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+     "url": "https://huggingface.co/papers/2612.06455",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-03"
+     }
+    },
+    {
+     "id": "2612.07890",
+     "title": "CodeV: Taming Video Generation via Agentic Coding",
+     "url": "https://huggingface.co/papers/2612.07890",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-04"
+     }
+    },
+    {
+     "id": "2612.05783",
+     "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+     "url": "https://huggingface.co/papers/2612.05783",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-03"
+     }
+    },
+    {
+     "id": "2612.07271",
+     "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+     "url": "https://huggingface.co/papers/2612.07271",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-04"
+     }
+    },
+    {
+     "id": "2612.07395",
+     "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+     "url": "https://huggingface.co/papers/2612.07395",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-04"
+     }
+    },
+    {
+     "id": "2611.31397",
+     "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+     "url": "https://huggingface.co/papers/2611.31397",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-23"
+     }
+    },
+    {
+     "id": "2611.38624",
+     "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+     "url": "https://huggingface.co/papers/2611.38624",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-28"
+     }
+    },
+    {
+     "id": "2611.38824",
+     "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+     "url": "https://huggingface.co/papers/2611.38824",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-28"
+     }
+    },
+    {
+     "id": "2611.38651",
+     "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+     "url": "https://huggingface.co/papers/2611.38651",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-28"
+     }
+    },
+    {
+     "id": "2612.03822",
+     "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+     "url": "https://huggingface.co/papers/2612.03822",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-02"
+     }
+    },
+    {
+     "id": "2611.34292",
+     "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
+     "url": "https://huggingface.co/papers/2611.34292",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-11-25"
+     }
+    },
+    {
+     "id": "2612.00794",
+     "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
+     "url": "https://huggingface.co/papers/2612.00794",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-01"
+     }
+    }
+   ],
+   "changed": [],
+   "gone": []
+  },
+  "hn": {
+   "new": [
+    {
+     "id": "50790538",
+     "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+     "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+     "meta": {
+      "score": 29,
+      "comments": 7
+     }
+    },
+    {
+     "id": "50787397",
+     "title": "NSA weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+     "meta": {
+      "score": 208,
+      "comments": 194
+     }
+    },
+    {
+     "id": "50783703",
+     "title": "LLM UI smells and how to avoid them",
+     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+     "meta": {
+      "score": 826,
+      "comments": 290
+     }
+    },
+    {
+     "id": "50788769",
+     "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+     "url": "https://twitter.com/game00dev/status/2129709935953076495",
+     "meta": {
+      "score": 218,
+      "comments": 56
+     }
+    },
+    {
+     "id": "50788570",
+     "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+     "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+     "meta": {
+      "score": 160,
+      "comments": 52
+     }
+    },
+    {
+     "id": "50787125",
+     "title": "Learnings from running an LLM honeypot network",
+     "url": "https://vectoral.com/blog/llm-honeypot-network",
+     "meta": {
+      "score": 85,
+      "comments": 14
+     }
+    },
+    {
+     "id": "50785139",
+     "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+     "url": "https://cactuscompute.com/blog/mirage",
+     "meta": {
+      "score": 69,
+      "comments": 14
+     }
+    },
+    {
+     "id": "50785466",
+     "title": "Mid-conversation system instructions in the Gemini API",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "meta": {
+      "score": 92,
+      "comments": 29
+     }
+    }
+   ],
+   "changed": [],
+   "gone": []
+  }
+ },
+ "counts": {
+  "openrouter": {
+   "new": 1,
+   "changed": 8,
+   "gone": 1,
+   "total": 464
+  },
+  "mcp": {
+   "new": 1,
+   "changed": 0,
+   "gone": 0,
+   "total": 185
+  },
+  "hf": {
+   "new": 14,
+   "changed": 0,
+   "gone": 0,
+   "total": 40
+  },
+  "hn": {
+   "new": 8,
+   "changed": 0,
+   "gone": 0,
+   "total": 9
+  }
+ }
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:44:25+08:00",
+ "updated": "2026-12-07T12:05:25+08:00",
  "sources": {
   "openrouter": {
    "stealth/tinsel-alpha": {
@@ -317,12 +317,12 @@
      "ctx": 1048576
     }
    },
-   "baidu/ernie-5.5-flash-preview:free": {
-    "title": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+   "baidu/ernie-5.5-flash-preview": {
+    "title": "Baidu: ERNIE-5.5-Flash-Preview",
     "url": "https://openrouter.ai/models/baidu/ernie-5.5-flash-preview",
     "meta": {
-     "prompt": 0.0,
-     "completion": 0.0,
+     "prompt": 0.28,
+     "completion": 1.13,
      "ctx": 1024000
     }
    },
@@ -1059,7 +1059,7 @@
     "title": "DeepSeek: DeepSeek Pro Latest",
     "url": "https://openrouter.ai/models/~deepseek/deepseek-pro-latest",
     "meta": {
-     "prompt": 0.1307,
+     "prompt": 0.3,
      "completion": 4.4,
      "ctx": 1048576
     }
@@ -1338,8 +1338,8 @@
     "title": "Z.ai: GLM 5.3 Flash",
     "url": "https://openrouter.ai/models/z-ai/glm-5.3-flash",
     "meta": {
-     "prompt": 0.15,
-     "completion": 0.5,
+     "prompt": 0.0356,
+     "completion": 0.0815,
      "ctx": 1048576
     }
    },
@@ -1491,7 +1491,7 @@
     "title": "DeepSeek: DeepSeek V4 Pro 0813",
     "url": "https://openrouter.ai/models/deepseek/deepseek-v4-pro-0813",
     "meta": {
-     "prompt": 0.1307,
+     "prompt": 0.3,
      "completion": 4.4,
      "ctx": 1048576
     }
@@ -1824,8 +1824,8 @@
     "title": "OpenAI: GPT-5.6 Sol",
     "url": "https://openrouter.ai/models/openai/gpt-5.6-sol",
     "meta": {
-     "prompt": 5.0,
-     "completion": 30.0,
+     "prompt": 5.5,
+     "completion": 33.0,
      "ctx": 1050000
     }
    },
@@ -2247,8 +2247,8 @@
     "title": "Qwen: Qwen3.6 35B A3B",
     "url": "https://openrouter.ai/models/qwen/qwen3.6-35b-a3b",
     "meta": {
-     "prompt": 0.107,
-     "completion": 0.805,
+     "prompt": 0.12,
+     "completion": 0.9,
      "ctx": 262144
     }
    },
@@ -2562,8 +2562,8 @@
     "title": "Qwen: Qwen3.5-9B",
     "url": "https://openrouter.ai/models/qwen/qwen3.5-9b",
     "meta": {
-     "prompt": 0.085,
-     "completion": 0.125,
+     "prompt": 0.083,
+     "completion": 0.123,
      "ctx": 262144
     }
    },
@@ -3021,8 +3021,8 @@
     "title": "DeepSeek: DeepSeek V3.2",
     "url": "https://openrouter.ai/models/deepseek/deepseek-v3.2",
     "meta": {
-     "prompt": 0.259,
-     "completion": 0.8,
+     "prompt": 0.28,
+     "completion": 0.42,
      "ctx": 163840
     }
    },
@@ -3769,7 +3769,7 @@
     "url": "https://openrouter.ai/models/google/gemma-3-27b-it",
     "meta": {
      "prompt": 0.08,
-     "completion": 0.45,
+     "completion": 0.16,
      "ctx": 131072
     }
    },
@@ -5068,6 +5068,14 @@
      "version": "1.0.0"
     }
    },
+   "ai.aego/aedis": {
+    "title": "Aedis engineering checks",
+    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aego/aedis",
+    "meta": {
+     "desc": "Structural and energy checks (Eurocodes, national rules) with clause-cited audit trails; DRAFTs.",
+     "version": "0.1.0"
+    }
+   },
    "ai.aeoengine/best-ai-search-agency-aeo-report": {
     "title": "Best AI Search Agency AEO Report",
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aeoengine/best-ai-search-agency-aeo-report",
@@ -5651,25 +5659,135 @@
      "desc": "Turn designs into shipped parts: quote 3D printing, CNC, and decals, then check out.",
      "version": "0.1.0"
     }
-   },
-   "ai.agenticplug/agent-ready-report": {
-    "title": "Agent Ready Report",
-    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agenticplug/agent-ready-report",
-    "meta": {
-     "desc": "Scan any public website and see how ready it is for AI agents and AI search, explained plainly.",
-     "version": "1.0.0"
-    }
-   },
-   "ai.agenticshelf/graffeo": {
-    "title": "Graffeo Coffee Roasting",
-    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agenticshelf/graffeo",
-    "meta": {
-     "desc": "Live MCP catalog for Graffeo Coffee Roasting — North Beach SF specialty coffee since 1935.",
-     "version": "1.0.0"
-    }
    }
   },
   "hf": {
+   "2612.07628": {
+    "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+    "url": "https://huggingface.co/papers/2612.07628",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-12-04"
+    }
+   },
+   "2612.05284": {
+    "title": "Robots Should Not Start Over",
+    "url": "https://huggingface.co/papers/2612.05284",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-12-03"
+    }
+   },
+   "2612.06455": {
+    "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+    "url": "https://huggingface.co/papers/2612.06455",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-12-03"
+    }
+   },
+   "2612.07890": {
+    "title": "CodeV: Taming Video Generation via Agentic Coding",
+    "url": "https://huggingface.co/papers/2612.07890",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-12-04"
+    }
+   },
+   "2612.05783": {
+    "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+    "url": "https://huggingface.co/papers/2612.05783",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-12-03"
+    }
+   },
+   "2612.07271": {
+    "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+    "url": "https://huggingface.co/papers/2612.07271",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-12-04"
+    }
+   },
+   "2612.07395": {
+    "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+    "url": "https://huggingface.co/papers/2612.07395",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-12-04"
+    }
+   },
+   "2611.31397": {
+    "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+    "url": "https://huggingface.co/papers/2611.31397",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-11-23"
+    }
+   },
+   "2611.38624": {
+    "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+    "url": "https://huggingface.co/papers/2611.38624",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-11-28"
+    }
+   },
+   "2611.38824": {
+    "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+    "url": "https://huggingface.co/papers/2611.38824",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-11-28"
+    }
+   },
+   "2611.38651": {
+    "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+    "url": "https://huggingface.co/papers/2611.38651",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-11-28"
+    }
+   },
+   "2612.03822": {
+    "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+    "url": "https://huggingface.co/papers/2612.03822",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-12-02"
+    }
+   },
+   "2611.34292": {
+    "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
+    "url": "https://huggingface.co/papers/2611.34292",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-11-25"
+    }
+   },
+   "2612.00794": {
+    "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
+    "url": "https://huggingface.co/papers/2612.00794",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-12-01"
+    }
+   },
    "2612.04936": {
     "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
     "url": "https://huggingface.co/papers/2612.04936",
@@ -5903,245 +6021,79 @@
      "cm": 2,
      "pub": "2026-12-03"
     }
-   },
-   "2612.02323": {
-    "title": "A transductive framework for boosting zero-shot out-of-distribution detection",
-    "url": "https://huggingface.co/papers/2612.02323",
-    "meta": {
-     "up": null,
-     "cm": 2,
-     "pub": "2026-12-01"
-    }
-   },
-   "2612.06090": {
-    "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
-    "url": "https://huggingface.co/papers/2612.06090",
-    "meta": {
-     "up": null,
-     "cm": 2,
-     "pub": "2026-12-03"
-    }
-   },
-   "2612.03276": {
-    "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
-    "url": "https://huggingface.co/papers/2612.03276",
-    "meta": {
-     "up": null,
-     "cm": 2,
-     "pub": "2026-12-02"
-    }
-   },
-   "2611.41408": {
-    "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
-    "url": "https://huggingface.co/papers/2611.41408",
-    "meta": {
-     "up": null,
-     "cm": 2,
-     "pub": "2026-11-30"
-    }
-   },
-   "2611.40816": {
-    "title": "ZoomLynx: Learning to Zoom In on What Matters",
-    "url": "https://huggingface.co/papers/2611.40816",
-    "meta": {
-     "up": null,
-     "cm": 2,
-     "pub": "2026-11-30"
-    }
-   },
-   "2611.40817": {
-    "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
-    "url": "https://huggingface.co/papers/2611.40817",
-    "meta": {
-     "up": null,
-     "cm": 2,
-     "pub": "2026-11-30"
-    }
-   },
-   "2612.02332": {
-    "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
-    "url": "https://huggingface.co/papers/2612.02332",
-    "meta": {
-     "up": null,
-     "cm": 2,
-     "pub": "2026-12-01"
-    }
-   },
-   "2612.05501": {
-    "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
-    "url": "https://huggingface.co/papers/2612.05501",
-    "meta": {
-     "up": null,
-     "cm": 2,
-     "pub": "2026-12-03"
-    }
-   },
-   "2612.02329": {
-    "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
-    "url": "https://huggingface.co/papers/2612.02329",
-    "meta": {
-     "up": null,
-     "cm": 2,
-     "pub": "2026-12-03"
-    }
-   },
-   "2612.05986": {
-    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-    "url": "https://huggingface.co/papers/2612.05986",
-    "meta": {
-     "up": null,
-     "cm": 2,
-     "pub": "2026-12-03"
-    }
-   },
-   "2611.28177": {
-    "title": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores",
-    "url": "https://huggingface.co/papers/2611.28177",
-    "meta": {
-     "up": null,
-     "cm": 3,
-     "pub": "2026-12-01"
-    }
-   },
-   "2612.06310": {
-    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-    "url": "https://huggingface.co/papers/2612.06310",
-    "meta": {
-     "up": null,
-     "cm": 5,
-     "pub": "2026-12-03"
-    }
-   },
-   "2612.06298": {
-    "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
-    "url": "https://huggingface.co/papers/2612.06298",
-    "meta": {
-     "up": null,
-     "cm": 2,
-     "pub": "2026-12-03"
-    }
-   },
-   "2612.06137": {
-    "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-    "url": "https://huggingface.co/papers/2612.06137",
-    "meta": {
-     "up": null,
-     "cm": 2,
-     "pub": "2026-12-03"
-    }
    }
   },
   "hn": {
-   "50775641": {
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "50790538": {
+    "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+    "url": "https://www.cnas.org/publications/reports/sovereign-agents",
     "meta": {
-     "score": 962,
-     "comments": 688
+     "score": 29,
+     "comments": 7
+    }
+   },
+   "50787397": {
+    "title": "NSA weighing restrictions on AI-powered cryptography work",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "meta": {
+     "score": 208,
+     "comments": 194
+    }
+   },
+   "50783703": {
+    "title": "LLM UI smells and how to avoid them",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "meta": {
+     "score": 826,
+     "comments": 290
+    }
+   },
+   "50788769": {
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "meta": {
+     "score": 218,
+     "comments": 56
     }
    },
    "50779419": {
     "title": "The bitter lesson for agent memory",
     "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
     "meta": {
-     "score": 157,
-     "comments": 50
+     "score": 585,
+     "comments": 180
     }
    },
-   "50778976": {
-    "title": "I gave Claude a $100 drone and some instructions",
-    "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "50788570": {
+    "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+    "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
     "meta": {
-     "score": 70,
-     "comments": 17
+     "score": 160,
+     "comments": 52
     }
    },
-   "50780294": {
-    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "50787125": {
+    "title": "Learnings from running an LLM honeypot network",
+    "url": "https://vectoral.com/blog/llm-honeypot-network",
     "meta": {
-     "score": 10,
-     "comments": 0
+     "score": 85,
+     "comments": 14
     }
    },
-   "50774578": {
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "url": "https://mistral.ai/products/vibe/",
+   "50785139": {
+    "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+    "url": "https://cactuscompute.com/blog/mirage",
     "meta": {
-     "score": 345,
-     "comments": 121
+     "score": 69,
+     "comments": 14
     }
    },
-   "50779417": {
-    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-    "url": "https://ghollbeck.github.io/claude-coke-blog/",
+   "50785466": {
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
     "meta": {
-     "score": 20,
-     "comments": 13
-    }
-   },
-   "50777717": {
-    "title": "All-Attention Transformer",
-    "url": "https://arxiv.org/abs/1907.01470",
-    "meta": {
-     "score": 39,
-     "comments": 8
-    }
-   },
-   "50773867": {
-    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-    "meta": {
-     "score": 126,
-     "comments": 49
-    }
-   },
-   "50777628": {
-    "title": "Anthropic is not living up to its ideals",
-    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-    "meta": {
-     "score": 318,
-     "comments": 214
-    }
-   },
-   "50777949": {
-    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-    "meta": {
-     "score": 169,
-     "comments": 62
-    }
-   },
-   "50780151": {
-    "title": "Six Experts on Reclaiming AI for the Public Good",
-    "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
-    "meta": {
-     "score": 8,
-     "comments": 1
-    }
-   },
-   "50778122": {
-    "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-    "url": "https://d20bench.com",
-    "meta": {
-     "score": 26,
-     "comments": 1
-    }
-   },
-   "50779966": {
-    "title": "Centralized AI Games, Centralized AI Prizes",
-    "url": "https://www.pond.is/p/centralized-ai-games-centralized",
-    "meta": {
-     "score": 3,
-     "comments": 0
-    }
-   },
-   "50773105": {
-    "title": "OpenAI mcpfs: MCP Filesystem Tools",
-    "url": "https://github.com/openai/mcpfs",
-    "meta": {
-     "score": 120,
-     "comments": 58
+     "score": 92,
+     "comments": 29
     }
    }
   }
