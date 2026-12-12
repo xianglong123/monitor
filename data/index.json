@@ -1,5 +1,36 @@
 [
  {
+  "date": "2026-12-12",
+  "baseline": false,
+  "counts": {
+   "openrouter": {
+    "new": 2,
+    "changed": 15,
+    "gone": 9,
+    "total": 466
+   },
+   "mcp": {
+    "new": 1,
+    "changed": 0,
+    "gone": 0,
+    "total": 184
+   },
+   "hf": {
+    "new": 6,
+    "changed": 34,
+    "gone": 0,
+    "total": 40
+   },
+   "hn": {
+    "new": 10,
+    "changed": 0,
+    "gone": 0,
+    "total": 12
+   }
+  },
+  "errors": []
+ },
+ {
   "date": "2026-12-11",
   "baseline": false,
   "counts": {
