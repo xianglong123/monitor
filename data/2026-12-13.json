@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T17:55:16+08:00",
+ "baseline": false,
+ "sources": {
+  "openrouter": {
+   "new": [],
+   "changed": [
+    {
+     "id": "qwen/qwen4-35b-a3b:tee",
+     "title": "Qwen: Qwen4 35B A3B (TEE)",
+     "url": "https://openrouter.ai/models/qwen/qwen4-35b-a3b",
+     "from": {
+      "prompt": 0.039,
+      "completion": 0.29,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.029,
+      "completion": 0.175,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "amazon/ergo-1.0:tee",
+     "title": "Amazon Ergo (TEE)",
+     "url": "https://openrouter.ai/models/amazon/ergo-1.0",
+     "from": {
+      "prompt": 0.765,
+      "completion": 2.385,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.6375,
+      "completion": 1.9875,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "~moonshotai/kimi-pro-latest",
+     "title": "MoonshotAI: Kimi Pro Latest",
+     "url": "https://openrouter.ai/models/~moonshotai/kimi-pro-latest",
+     "from": {
+      "prompt": 0.2403,
+      "completion": 8.1523,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.253,
+      "completion": 8.1,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "qwen/qwen3.8-27b",
+     "title": "Qwen: Qwen3.8 27B",
+     "url": "https://openrouter.ai/models/qwen/qwen3.8-27b",
+     "from": {
+      "prompt": 0.04,
+      "completion": 1.35,
+      "ctx": 1024000
+     },
+     "to": {
+      "prompt": 0.06,
+      "completion": 1.96,
+      "ctx": 1024000
+     }
+    },
+    {
+     "id": "z-ai/glm-5.2",
+     "title": "Z.ai: GLM 5.2",
+     "url": "https://openrouter.ai/models/z-ai/glm-5.2",
+     "from": {
+      "prompt": 0.007,
+      "completion": 5.8,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.62,
+      "completion": 2.42,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "qwen/qwen3-vl-235b-a22b-instruct",
+     "title": "Qwen: Qwen3 VL 235B A22B Instruct",
+     "url": "https://openrouter.ai/models/qwen/qwen3-vl-235b-a22b-instruct",
+     "from": {
+      "prompt": 0.21,
+      "completion": 1.9,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.2,
+      "completion": 0.88,
+      "ctx": 262144
+     }
+    }
+   ],
+   "gone": []
+  },
+  "mcp": {
+   "new": [
+    {
+     "id": "ai.actionplane/mcp",
+     "title": "ActionPlane",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.actionplane/mcp",
+     "meta": {
+      "desc": "Preview, approve, execute, audit, and roll back AI agent writes to CRM, ITSM, and ERP systems.",
+      "version": "1.0.0"
+     }
+    }
+   ],
+   "changed": [],
+   "gone": []
+  },
+  "hf": {
+   "new": [],
+   "changed": [
+    {
+     "id": "2612.17346",
+     "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+     "url": "https://huggingface.co/papers/2612.17346",
+     "from": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-10"
+     },
+     "to": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-12-10"
+     }
+    }
+   ],
+   "gone": []
+  },
+  "hn": {
+   "new": [],
+   "changed": [],
+   "gone": []
+  }
+ },
+ "counts": {
+  "openrouter": {
+   "new": 0,
+   "changed": 6,
+   "gone": 0,
+   "total": 466
+  },
+  "mcp": {
+   "new": 1,
+   "changed": 0,
+   "gone": 0,
+   "total": 181
+  },
+  "hf": {
+   "new": 0,
+   "changed": 1,
+   "gone": 0,
+   "total": 40
+  },
+  "hn": {
+   "new": 0,
+   "changed": 0,
+   "gone": 0,
+   "total": 0
+  }
+ }
+}

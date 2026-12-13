@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:13:10+08:00",
+ "updated": "2026-12-13T17:55:16+08:00",
  "sources": {
   "openrouter": {
    "openai/gpt-6.3-astra": {
@@ -51,8 +51,8 @@
     "title": "Qwen: Qwen4 35B A3B (TEE)",
     "url": "https://openrouter.ai/models/qwen/qwen4-35b-a3b",
     "meta": {
-     "prompt": 0.039,
-     "completion": 0.29,
+     "prompt": 0.029,
+     "completion": 0.175,
      "ctx": 1048576
     }
    },
@@ -105,8 +105,8 @@
     "title": "Amazon Ergo (TEE)",
     "url": "https://openrouter.ai/models/amazon/ergo-1.0",
     "meta": {
-     "prompt": 0.765,
-     "completion": 2.385,
+     "prompt": 0.6375,
+     "completion": 1.9875,
      "ctx": 1048576
     }
    },
@@ -150,8 +150,8 @@
     "title": "MoonshotAI: Kimi Pro Latest",
     "url": "https://openrouter.ai/models/~moonshotai/kimi-pro-latest",
     "meta": {
-     "prompt": 0.2403,
-     "completion": 8.1523,
+     "prompt": 0.253,
+     "completion": 8.1,
      "ctx": 1048576
     }
    },
@@ -1491,8 +1491,8 @@
     "title": "Qwen: Qwen3.8 27B",
     "url": "https://openrouter.ai/models/qwen/qwen3.8-27b",
     "meta": {
-     "prompt": 0.04,
-     "completion": 1.35,
+     "prompt": 0.06,
+     "completion": 1.96,
      "ctx": 1024000
     }
    },
@@ -2004,8 +2004,8 @@
     "title": "Z.ai: GLM 5.2",
     "url": "https://openrouter.ai/models/z-ai/glm-5.2",
     "meta": {
-     "prompt": 0.007,
-     "completion": 5.8,
+     "prompt": 0.62,
+     "completion": 2.42,
      "ctx": 1048576
     }
    },
@@ -3318,8 +3318,8 @@
     "title": "Qwen: Qwen3 VL 235B A22B Instruct",
     "url": "https://openrouter.ai/models/qwen/qwen3-vl-235b-a22b-instruct",
     "meta": {
-     "prompt": 0.21,
-     "completion": 1.9,
+     "prompt": 0.2,
+     "completion": 0.88,
      "ctx": 262144
     }
    },
@@ -4942,6 +4942,14 @@
      "version": "2.0.0"
     }
    },
+   "ai.actionplane/mcp": {
+    "title": "ActionPlane",
+    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.actionplane/mcp",
+    "meta": {
+     "desc": "Preview, approve, execute, audit, and roll back AI agent writes to CRM, ITSM, and ERP systems.",
+     "version": "1.0.0"
+    }
+   },
    "ai.actwise/ideation": {
     "title": "ai.actwise/ideation",
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.actwise/ideation",
@@ -5637,38 +5645,6 @@
      "desc": "Threads, Instagram reels & profiles, Truth Social posts & LinkedIn company/profile scraper MCP API.",
      "version": "1.5.0"
     }
-   },
-   "ai.agentapihub/tiktok-instagram-short-video-creator-mcp": {
-    "title": "AgentAPIHub — Google SERP, News, Trends & Clean Web-to-Markdown MCP",
-    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agentapihub/tiktok-instagram-short-video-creator-mcp",
-    "meta": {
-     "desc": "Google SERP, News, Trends, Autocomplete & URL-to-clean-Markdown MCP ($0.001/call, x402 or key).",
-     "version": "1.0.0"
-    }
-   },
-   "ai.agentapihub/twitter-x-tweets-trending-topics-search-mcp": {
-    "title": "AgentAPIHub — Real-Time X (Twitter) Search, Tweets, Threads & Profiles MCP",
-    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agentapihub/twitter-x-tweets-trending-topics-search-mcp",
-    "meta": {
-     "desc": "Real-time X/Twitter search, tweets, threads, replies & profiles MCP (-87% compact tokens & x402).",
-     "version": "1.0.0"
-    }
-   },
-   "ai.agentapihub/youtube-transcript-video-subtitles-search-mcp": {
-    "title": "AgentAPIHub — Zero-Signup x402 Base USDC Data & Search MCP Hub",
-    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agentapihub/youtube-transcript-video-subtitles-search-mcp",
-    "meta": {
-     "desc": "Zero-signup x402 Base USDC & API-key MCP hub for Search, X, Video, Commerce, Jobs & SEC EDGAR.",
-     "version": "1.0.0"
-    }
-   },
-   "ai.agentasy/cronjob": {
-    "title": "agent-cronjob",
-    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agentasy/cronjob",
-    "meta": {
-     "desc": "Scheduled, HMAC-signed, retried webhook triggers for AI agents. No account: self-register via tools.",
-     "version": "0.0.1"
-    }
    }
   },
   "hf": {
@@ -6001,7 +5977,7 @@
     "url": "https://huggingface.co/papers/2612.17346",
     "meta": {
      "up": null,
-     "cm": 2,
+     "cm": 3,
      "pub": "2026-12-10"
     }
    },
@@ -6033,103 +6009,6 @@
     }
    }
   },
-  "hn": {
-   "50863065": {
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "meta": {
-     "score": 189,
-     "comments": 57
-    }
-   },
-   "50857431": {
-    "title": "GPT-6.3 Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-    "meta": {
-     "score": 1510,
-     "comments": 820
-    }
-   },
-   "50864368": {
-    "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-    "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-    "meta": {
-     "score": 17,
-     "comments": 7
-    }
-   },
-   "50864361": {
-    "title": "One-shot fifteen minute game creation as an AI benchmark",
-    "url": "https://news.ycombinator.com/item?id=50864361",
-    "meta": {
-     "score": 19,
-     "comments": 4
-    }
-   },
-   "50859326": {
-    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-    "meta": {
-     "score": 430,
-     "comments": 196
-    }
-   },
-   "50861666": {
-    "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-    "url": "https://eraofai.org/",
-    "meta": {
-     "score": 70,
-     "comments": 22
-    }
-   },
-   "50862399": {
-    "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-    "url": "https://rdui.app",
-    "meta": {
-     "score": 17,
-     "comments": 3
-    }
-   },
-   "50855968": {
-    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-    "url": "https://arxiv.org/abs/2509.24372",
-    "meta": {
-     "score": 211,
-     "comments": 40
-    }
-   },
-   "50852005": {
-    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "meta": {
-     "score": 2004,
-     "comments": 967
-    }
-   },
-   "50850418": {
-    "title": "OpenFace – A permanent archive for open-source AI models",
-    "url": "https://openface.co/",
-    "meta": {
-     "score": 959,
-     "comments": 184
-    }
-   },
-   "50855390": {
-    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-    "url": "https://twitter.com/jcenters/status/2131159012800626885",
-    "meta": {
-     "score": 460,
-     "comments": 319
-    }
-   },
-   "50848787": {
-    "title": "Is your son an open source AI hacker?",
-    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "meta": {
-     "score": 1123,
-     "comments": 196
-    }
-   }
-  }
+  "hn": {}
  }
 }
