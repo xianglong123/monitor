@@ -1,0 +1,377 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T09:53:24+08:00",
+ "baseline": false,
+ "sources": {
+  "openrouter": {
+   "new": [],
+   "changed": [
+    {
+     "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+     "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1214",
+     "from": {
+      "prompt": 0.05,
+      "completion": 0.15,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.045,
+      "completion": 0.177,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "amazon/ergo-1.0",
+     "title": "Amazon Ergo",
+     "url": "https://openrouter.ai/models/amazon/ergo-1.0",
+     "from": {
+      "prompt": 0.78,
+      "completion": 2.34,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 1.0,
+      "completion": 3.0,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "~deepseek/deepseek-pro-latest",
+     "title": "DeepSeek: DeepSeek Pro Latest",
+     "url": "https://openrouter.ai/models/~deepseek/deepseek-pro-latest",
+     "from": {
+      "prompt": 0.66,
+      "completion": 1.98,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 1.32,
+      "completion": 3.96,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash",
+     "title": "DeepSeek: DeepSeek V4.1 Flash",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash",
+     "from": {
+      "prompt": 0.05,
+      "completion": 0.48,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.13,
+      "completion": 0.59,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4-pro-0813",
+     "title": "DeepSeek: DeepSeek V4 Pro 0813",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4-pro-0813",
+     "from": {
+      "prompt": 0.66,
+      "completion": 1.98,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 1.32,
+      "completion": 3.96,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "nvidia/nemotron-3.5-lightning",
+     "title": "NVIDIA: Nemotron 3.5 Lightning",
+     "url": "https://openrouter.ai/models/nvidia/nemotron-3.5-lightning",
+     "from": {
+      "prompt": 0.02,
+      "completion": 0.096,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.025,
+      "completion": 0.1,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "qwen/qwen3.6-35b-a3b",
+     "title": "Qwen: Qwen3.6 35B A3B",
+     "url": "https://openrouter.ai/models/qwen/qwen3.6-35b-a3b",
+     "from": {
+      "prompt": 0.12,
+      "completion": 0.9,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.111,
+      "completion": 0.835,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "z-ai/glm-5.1",
+     "title": "Z.ai: GLM 5.1",
+     "url": "https://openrouter.ai/models/z-ai/glm-5.1",
+     "from": {
+      "prompt": 0.94,
+      "completion": 2.95,
+      "ctx": 204800
+     },
+     "to": {
+      "prompt": 0.966,
+      "completion": 3.036,
+      "ctx": 204800
+     }
+    },
+    {
+     "id": "z-ai/glm-5.1:tee",
+     "title": "Z.ai: GLM 5.1 (TEE)",
+     "url": "https://openrouter.ai/models/z-ai/glm-5.1",
+     "from": {
+      "prompt": 0.94,
+      "completion": 2.95,
+      "ctx": 202752
+     },
+     "to": {
+      "prompt": 1.25,
+      "completion": 4.0,
+      "ctx": 202752
+     }
+    },
+    {
+     "id": "qwen/qwen3.5-35b-a3b",
+     "title": "Qwen: Qwen3.5-35B-A3B",
+     "url": "https://openrouter.ai/models/qwen/qwen3.5-35b-a3b",
+     "from": {
+      "prompt": 0.15,
+      "completion": 1.0,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.065,
+      "completion": 0.75,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "qwen/qwen3-235b-a22b-2507",
+     "title": "Qwen: Qwen3 235B A22B Instruct 2507",
+     "url": "https://openrouter.ai/models/qwen/qwen3-235b-a22b-2507",
+     "from": {
+      "prompt": 0.09,
+      "completion": 0.55,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.14,
+      "completion": 0.8,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "google/gemma-3-27b-it",
+     "title": "Google: Gemma 3 27B",
+     "url": "https://openrouter.ai/models/google/gemma-3-27b-it",
+     "from": {
+      "prompt": 0.08,
+      "completion": 0.45,
+      "ctx": 131072
+     },
+     "to": {
+      "prompt": 0.08,
+      "completion": 0.16,
+      "ctx": 131072
+     }
+    }
+   ],
+   "gone": []
+  },
+  "mcp": {
+   "new": [],
+   "changed": [],
+   "gone": []
+  },
+  "hf": {
+   "new": [],
+   "changed": [
+    {
+     "id": "2612.28817",
+     "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+     "url": "https://huggingface.co/papers/2612.28817",
+     "from": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-12-17"
+     },
+     "to": {
+      "up": null,
+      "cm": 4,
+      "pub": "2026-12-17"
+     }
+    },
+    {
+     "id": "2612.29327",
+     "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+     "url": "https://huggingface.co/papers/2612.29327",
+     "from": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-17"
+     },
+     "to": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-12-17"
+     }
+    },
+    {
+     "id": "2612.28819",
+     "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+     "url": "https://huggingface.co/papers/2612.28819",
+     "from": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-17"
+     },
+     "to": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-12-17"
+     }
+    },
+    {
+     "id": "2612.25928",
+     "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+     "url": "https://huggingface.co/papers/2612.25928",
+     "from": {
+      "up": null,
+      "cm": 4,
+      "pub": "2026-12-16"
+     },
+     "to": {
+      "up": null,
+      "cm": 5,
+      "pub": "2026-12-16"
+     }
+    }
+   ],
+   "gone": []
+  },
+  "hn": {
+   "new": [
+    {
+     "id": "50980867",
+     "title": "I got a live feed of everyone's Gemini chat titles",
+     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+     "meta": {
+      "score": 472,
+      "comments": 146
+     }
+    },
+    {
+     "id": "50983734",
+     "title": "Anthropic's developer backlash has officially broken a GitHub record",
+     "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+     "meta": {
+      "score": 76,
+      "comments": 33
+     }
+    },
+    {
+     "id": "50982646",
+     "title": "Mixture-of-Loops Transformer",
+     "url": "https://arxiv.org/abs/2611.34923",
+     "meta": {
+      "score": 35,
+      "comments": 2
+     }
+    },
+    {
+     "id": "50976255",
+     "title": "Block Anthropic traffic from your websites",
+     "url": "https://github.com/LEXUGE/robotic",
+     "meta": {
+      "score": 1396,
+      "comments": 602
+     }
+    },
+    {
+     "id": "50983657",
+     "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+     "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+     "meta": {
+      "score": 5,
+      "comments": 3
+     }
+    },
+    {
+     "id": "50983207",
+     "title": "Goodbye, Anthropic",
+     "url": "https://verne.sh/goodbye-anthropic/",
+     "meta": {
+      "score": 14,
+      "comments": 8
+     }
+    },
+    {
+     "id": "50984048",
+     "title": "Anthropic to block Claude from being used to pretrain new AI models",
+     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "meta": {
+      "score": 8,
+      "comments": 0
+     }
+    },
+    {
+     "id": "50981622",
+     "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
+     "url": "https://tangenteffect.com/posts/the-chefs-won/",
+     "meta": {
+      "score": 17,
+      "comments": 4
+     }
+    },
+    {
+     "id": "50984133",
+     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+     "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+     "meta": {
+      "score": 3,
+      "comments": 0
+     }
+    }
+   ],
+   "changed": [],
+   "gone": []
+  }
+ },
+ "counts": {
+  "openrouter": {
+   "new": 0,
+   "changed": 12,
+   "gone": 0,
+   "total": 479
+  },
+  "mcp": {
+   "new": 0,
+   "changed": 0,
+   "gone": 0,
+   "total": 166
+  },
+  "hf": {
+   "new": 0,
+   "changed": 4,
+   "gone": 0,
+   "total": 40
+  },
+  "hn": {
+   "new": 9,
+   "changed": 0,
+   "gone": 0,
+   "total": 9
+  }
+ }
+}
