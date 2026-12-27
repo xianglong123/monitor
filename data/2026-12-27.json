@@ -1,0 +1,439 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T10:20:19+08:00",
+ "baseline": false,
+ "sources": {
+  "openrouter": {
+   "new": [
+    {
+     "id": "tencent/hy4.1-flash:tee",
+     "title": "Tencent: Hy4.1 flash (TEE)",
+     "url": "https://openrouter.ai/models/tencent/hy4.1-flash",
+     "meta": {
+      "prompt": 0.15,
+      "completion": 0.6,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "qwen/qwen3-coder-next:tee",
+     "title": "Qwen: Qwen3 Coder Next (TEE)",
+     "url": "https://openrouter.ai/models/qwen/qwen3-coder-next",
+     "meta": {
+      "prompt": 0.11,
+      "completion": 0.8,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v3.2:tee",
+     "title": "DeepSeek: DeepSeek V3.2 (TEE)",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v3.2",
+     "meta": {
+      "prompt": 0.26,
+      "completion": 0.42,
+      "ctx": 163840
+     }
+    },
+    {
+     "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+     "title": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+     "url": "https://openrouter.ai/models/qwen/qwen3-vl-30b-a3b-instruct",
+     "meta": {
+      "prompt": 0.17,
+      "completion": 0.65,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "openai/gpt-oss-120b:tee",
+     "title": "OpenAI: gpt-oss-120b (TEE)",
+     "url": "https://openrouter.ai/models/openai/gpt-oss-120b",
+     "meta": {
+      "prompt": 0.09,
+      "completion": 0.36,
+      "ctx": 131072
+     }
+    },
+    {
+     "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+     "title": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+     "url": "https://openrouter.ai/models/qwen/qwen3-30b-a3b-instruct-2507",
+     "meta": {
+      "prompt": 0.1,
+      "completion": 0.32,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "mistralai/mistral-nemo:tee",
+     "title": "Mistral: Mistral Nemo (TEE)",
+     "url": "https://openrouter.ai/models/mistralai/mistral-nemo",
+     "meta": {
+      "prompt": 0.03,
+      "completion": 0.03,
+      "ctx": 131072
+     }
+    }
+   ],
+   "changed": [
+    {
+     "id": "~moonshotai/kimi-pro-latest:tee",
+     "title": "MoonshotAI: Kimi Pro Latest (TEE)",
+     "url": "https://openrouter.ai/models/~moonshotai/kimi-pro-latest",
+     "from": {
+      "prompt": 4.0,
+      "completion": 20.0,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 2.0,
+      "completion": 10.0,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "moonshotai/kimi-k3.1-pro:tee",
+     "title": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+     "url": "https://openrouter.ai/models/moonshotai/kimi-k3.1-pro",
+     "from": {
+      "prompt": 4.0,
+      "completion": 20.0,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 2.0,
+      "completion": 10.0,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+     "title": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1017",
+     "from": {
+      "prompt": 0.21,
+      "completion": 1.1,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.3,
+      "completion": 1.2,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "qwen/qwen3.8-27b",
+     "title": "Qwen: Qwen3.8 27B",
+     "url": "https://openrouter.ai/models/qwen/qwen3.8-27b",
+     "from": {
+      "prompt": 0.06,
+      "completion": 1.96,
+      "ctx": 1024000
+     },
+     "to": {
+      "prompt": 0.04,
+      "completion": 2.3,
+      "ctx": 1024000
+     }
+    },
+    {
+     "id": "google/gemma-4-31b-it",
+     "title": "Google: Gemma 4 31B",
+     "url": "https://openrouter.ai/models/google/gemma-4-31b-it",
+     "from": {
+      "prompt": 0.089,
+      "completion": 0.148,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.2,
+      "completion": 0.4,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "qwen/qwen3-30b-a3b-instruct-2507",
+     "title": "Qwen: Qwen3 30B A3B Instruct 2507",
+     "url": "https://openrouter.ai/models/qwen/qwen3-30b-a3b-instruct-2507",
+     "from": {
+      "prompt": 0.1,
+      "completion": 0.3,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.09,
+      "completion": 0.3,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "google/gemma-3-27b-it",
+     "title": "Google: Gemma 3 27B",
+     "url": "https://openrouter.ai/models/google/gemma-3-27b-it",
+     "from": {
+      "prompt": 0.08,
+      "completion": 0.16,
+      "ctx": 131072
+     },
+     "to": {
+      "prompt": 0.08,
+      "completion": 0.45,
+      "ctx": 131072
+     }
+    }
+   ],
+   "gone": [
+    {
+     "id": "moonshotai/kimi-k3:tee",
+     "title": "MoonshotAI: Kimi K3 (TEE)",
+     "url": "https://openrouter.ai/models/moonshotai/kimi-k3"
+    },
+    {
+     "id": "~moonshotai/kimi-latest:tee",
+     "title": "MoonshotAI: Kimi Latest (TEE)",
+     "url": "https://openrouter.ai/models/~moonshotai/kimi-latest"
+    }
+   ]
+  },
+  "mcp": {
+   "new": [
+    {
+     "id": "ac.newscience/biotech-catalyst-calendar",
+     "title": "Biotech Catalyst Calendar 2027 & JPM Healthcare",
+     "url": "https://github.com/founden-bot/expected-trial-results-2027",
+     "meta": {
+      "desc": "2027 biotech catalysts: JPM Healthcare schedule, 295 expected trial readouts, 82 FDA PDUFA dates.",
+      "version": "1.0.0"
+     }
+    },
+    {
+     "id": "ac.newscience/clinical-evidence",
+     "title": "NewScience",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ac.newscience/clinical-evidence",
+     "meta": {
+      "desc": "What AI did for each drug in human trials, with its source, trial status and posted results.",
+      "version": "1.0.0"
+     }
+    },
+    {
+     "id": "ac.newscience/clinical-trial-readouts",
+     "title": "Clinical trial readouts (306 results, 169 drugs)",
+     "url": "https://github.com/founden-bot/clinical-trial-readouts",
+     "meta": {
+      "desc": "306 announced human clinical trial results across 169 drugs, with each source's exact sentence.",
+      "version": "1.0.0"
+     }
+    },
+    {
+     "id": "ac.newscience/fda-complete-response-letters",
+     "title": "FDA refusal letters (complete response letters)",
+     "url": "https://github.com/founden-bot/fda-complete-response-letters",
+     "meta": {
+      "desc": "Why the FDA refused a drug: its complete response letters by drug, in the FDA's own sentences.",
+      "version": "1.0.0"
+     }
+    },
+    {
+     "id": "ac.newscience/pdufa-calendar",
+     "title": "FDA decision dates (PDUFA calendar)",
+     "url": "https://github.com/founden-bot/pdufa-calendar",
+     "meta": {
+      "desc": "When the FDA decides on each drug (PDUFA dates), with the company's own sentence and source.",
+      "version": "1.0.0"
+     }
+    },
+    {
+     "id": "ai.01010101/evidence-receipt",
+     "title": "01010101 Evidence Receipt",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.01010101/evidence-receipt",
+     "meta": {
+      "desc": "Check email auth and security headers; verify signed evidence receipts and recall stored residue.",
+      "version": "0.1.0"
+     }
+    },
+    {
+     "id": "ai.3drise/studio",
+     "title": "3DRise",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.3drise/studio",
+     "meta": {
+      "desc": "Build and edit interactive 3D scenes for the web, live in the 3DRise browser studio.",
+      "version": "1.0.0"
+     }
+    }
+   ],
+   "changed": [],
+   "gone": []
+  },
+  "hf": {
+   "new": [],
+   "changed": [
+    {
+     "id": "2612.41450",
+     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+     "url": "https://huggingface.co/papers/2612.41450",
+     "from": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-24"
+     },
+     "to": {
+      "up": null,
+      "cm": 5,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.41229",
+     "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+     "url": "https://huggingface.co/papers/2612.41229",
+     "from": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-24"
+     },
+     "to": {
+      "up": null,
+      "cm": 4,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.40502",
+     "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+     "url": "https://huggingface.co/papers/2612.40502",
+     "from": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-12-24"
+     },
+     "to": {
+      "up": null,
+      "cm": 4,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.41291",
+     "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+     "url": "https://huggingface.co/papers/2612.41291",
+     "from": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-24"
+     },
+     "to": {
+      "up": null,
+      "cm": 4,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.41368",
+     "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+     "url": "https://huggingface.co/papers/2612.41368",
+     "from": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-24"
+     },
+     "to": {
+      "up": null,
+      "cm": 4,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.40097",
+     "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+     "url": "https://huggingface.co/papers/2612.40097",
+     "from": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-12-24"
+     },
+     "to": {
+      "up": null,
+      "cm": 4,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.41454",
+     "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+     "url": "https://huggingface.co/papers/2612.41454",
+     "from": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-12-24"
+     },
+     "to": {
+      "up": null,
+      "cm": 4,
+      "pub": "2026-12-24"
+     }
+    }
+   ],
+   "gone": []
+  },
+  "hn": {
+   "new": [
+    {
+     "id": "51062875",
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "meta": {
+      "score": 799,
+      "comments": 337
+     }
+    },
+    {
+     "id": "51058031",
+     "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+     "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+     "meta": {
+      "score": 187,
+      "comments": 198
+     }
+    },
+    {
+     "id": "51068225",
+     "title": "US bill would require identity checks to download certain AI models",
+     "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+     "meta": {
+      "score": 95,
+      "comments": 34
+     }
+    }
+   ],
+   "changed": [],
+   "gone": []
+  }
+ },
+ "counts": {
+  "openrouter": {
+   "new": 7,
+   "changed": 7,
+   "gone": 2,
+   "total": 495
+  },
+  "mcp": {
+   "new": 7,
+   "changed": 0,
+   "gone": 0,
+   "total": 162
+  },
+  "hf": {
+   "new": 0,
+   "changed": 7,
+   "gone": 0,
+   "total": 40
+  },
+  "hn": {
+   "new": 3,
+   "changed": 0,
+   "gone": 0,
+   "total": 3
+  }
+ }
+}
