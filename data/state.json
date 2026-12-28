@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:20:19+08:00",
+ "updated": "2026-12-28T10:42:53+08:00",
  "sources": {
   "openrouter": {
    "moonshotai/kimi-k3.2-flash": {
@@ -24,8 +24,8 @@
     "title": "Tencent: Hy4.1 flash (TEE)",
     "url": "https://openrouter.ai/models/tencent/hy4.1-flash",
     "meta": {
-     "prompt": 0.15,
-     "completion": 0.6,
+     "prompt": 0.6,
+     "completion": 2.4,
      "ctx": 1048576
     }
    },
@@ -103,6 +103,15 @@
    },
    "meta/muse-glimmer-1.5": {
     "title": "Meta: Muse Glimmer 1.5",
+    "url": "https://openrouter.ai/models/meta/muse-glimmer-1.5",
+    "meta": {
+     "prompt": 0.29,
+     "completion": 1.2,
+     "ctx": 1048576
+    }
+   },
+   "meta/muse-glimmer-1.5:tee": {
+    "title": "Meta: Muse Glimmer 1.5 (TEE)",
     "url": "https://openrouter.ai/models/meta/muse-glimmer-1.5",
     "meta": {
      "prompt": 0.3,
@@ -204,8 +213,8 @@
     "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
     "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1214",
     "meta": {
-     "prompt": 0.026,
-     "completion": 0.151,
+     "prompt": 0.023,
+     "completion": 0.135,
      "ctx": 1048576
     }
    },
@@ -339,8 +348,8 @@
     "title": "Amazon Ergo (batch)",
     "url": "https://openrouter.ai/models/amazon/ergo-1.0",
     "meta": {
-     "prompt": 0.485,
-     "completion": 1.466,
+     "prompt": 0.5,
+     "completion": 1.337,
      "ctx": 1048576
     }
    },
@@ -348,8 +357,8 @@
     "title": "Amazon Ergo (TEE)",
     "url": "https://openrouter.ai/models/amazon/ergo-1.0",
     "meta": {
-     "prompt": 0.85,
-     "completion": 2.65,
+     "prompt": 1.6,
+     "completion": 5.05,
      "ctx": 1048576
     }
    },
@@ -393,8 +402,8 @@
     "title": "MoonshotAI: Kimi Pro Latest (TEE)",
     "url": "https://openrouter.ai/models/~moonshotai/kimi-pro-latest",
     "meta": {
-     "prompt": 2.0,
-     "completion": 10.0,
+     "prompt": 2.7,
+     "completion": 13.5,
      "ctx": 1048576
     }
    },
@@ -897,8 +906,8 @@
     "title": "MoonshotAI: Kimi K3.1 Pro (TEE)",
     "url": "https://openrouter.ai/models/moonshotai/kimi-k3.1-pro",
     "meta": {
-     "prompt": 2.0,
-     "completion": 10.0,
+     "prompt": 2.7,
+     "completion": 13.5,
      "ctx": 1048576
     }
    },
@@ -915,8 +924,8 @@
     "title": "DeepSeek: DeepSeek V4.1 Flash 1017",
     "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1017",
     "meta": {
-     "prompt": 0.04,
-     "completion": 0.3,
+     "prompt": 0.098,
+     "completion": 0.294,
      "ctx": 1048576
     }
    },
@@ -1770,8 +1779,8 @@
     "title": "Qwen: Qwen3.8 27B",
     "url": "https://openrouter.ai/models/qwen/qwen3.8-27b",
     "meta": {
-     "prompt": 0.04,
-     "completion": 2.3,
+     "prompt": 0.06,
+     "completion": 1.96,
      "ctx": 1024000
     }
    },
@@ -1860,8 +1869,8 @@
     "title": "NVIDIA: Nemotron 3.5 Lightning",
     "url": "https://openrouter.ai/models/nvidia/nemotron-3.5-lightning",
     "meta": {
-     "prompt": 0.025,
-     "completion": 0.1,
+     "prompt": 0.05,
+     "completion": 0.16,
      "ctx": 262144
     }
    },
@@ -2697,8 +2706,8 @@
     "title": "Z.ai: GLM 5.1",
     "url": "https://openrouter.ai/models/z-ai/glm-5.1",
     "meta": {
-     "prompt": 0.966,
-     "completion": 3.036,
+     "prompt": 1.95,
+     "completion": 6.2,
      "ctx": 204800
     }
    },
@@ -2706,8 +2715,8 @@
     "title": "Z.ai: GLM 5.1 (TEE)",
     "url": "https://openrouter.ai/models/z-ai/glm-5.1",
     "meta": {
-     "prompt": 1.25,
-     "completion": 4.0,
+     "prompt": 1.95,
+     "completion": 6.2,
      "ctx": 202752
     }
    },
@@ -2742,8 +2751,8 @@
     "title": "Google: Gemma 4 31B",
     "url": "https://openrouter.ai/models/google/gemma-4-31b-it",
     "meta": {
-     "prompt": 0.2,
-     "completion": 0.4,
+     "prompt": 0.035,
+     "completion": 0.058,
      "ctx": 262144
     }
    },
@@ -2760,8 +2769,8 @@
     "title": "Google: Gemma 4 31B (TEE)",
     "url": "https://openrouter.ai/models/google/gemma-4-31b-it",
     "meta": {
-     "prompt": 0.096,
-     "completion": 0.296,
+     "prompt": 0.095,
+     "completion": 0.29,
      "ctx": 262144
     }
    },
@@ -3390,8 +3399,8 @@
     "title": "DeepSeek: DeepSeek V3.2 (TEE)",
     "url": "https://openrouter.ai/models/deepseek/deepseek-v3.2",
     "meta": {
-     "prompt": 0.26,
-     "completion": 0.42,
+     "prompt": 1.42,
+     "completion": 4.7,
      "ctx": 163840
     }
    },
@@ -3678,8 +3687,8 @@
     "title": "OpenAI: gpt-oss-120b (TEE)",
     "url": "https://openrouter.ai/models/openai/gpt-oss-120b",
     "meta": {
-     "prompt": 0.09,
-     "completion": 0.36,
+     "prompt": 0.12,
+     "completion": 0.5,
      "ctx": 131072
     }
    },
@@ -4491,6 +4500,14 @@
      "version": "1.2.0"
     }
    },
+   "ac.newscience/biotech-acquisitions-2026": {
+    "title": "Biotech acquisitions of 2026",
+    "url": "https://github.com/founden-bot/biotech-acquisitions-2026",
+    "meta": {
+     "desc": "Who bought which drug company in 2026, for how much and how far its drug was (biotech M&A).",
+     "version": "1.0.0"
+    }
+   },
    "ac.newscience/biotech-catalyst-calendar": {
     "title": "Biotech Catalyst Calendar 2027 & JPM Healthcare",
     "url": "https://github.com/founden-bot/expected-trial-results-2027",
@@ -4499,11 +4516,35 @@
      "version": "1.0.0"
     }
    },
+   "ac.newscience/biotech-stock-screener": {
+    "title": "Biotech stock screener: FDA dates, trial results, cash",
+    "url": "https://github.com/founden-bot/biotech-stock-screener",
+    "meta": {
+     "desc": "Listed biotechs by next FDA date or trial result, how long the cash lasts, and Nasdaq warnings.",
+     "version": "1.0.0"
+    }
+   },
+   "ac.newscience/biotech-watchlist": {
+    "title": "Biotech watchlist: what is coming for your companies",
+    "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+    "meta": {
+     "desc": "FDA dates, trial results, late trials and talks ahead for a whole list of biotech tickers.",
+     "version": "1.0.0"
+    }
+   },
    "ac.newscience/clinical-evidence": {
     "title": "NewScience",
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ac.newscience/clinical-evidence",
     "meta": {
      "desc": "What AI did for each drug in human trials, with its source, trial status and posted results.",
+     "version": "1.0.0"
+    }
+   },
+   "ac.newscience/clinical-trial-failures-2026": {
+    "title": "Clinical trial failures of 2026",
+    "url": "https://github.com/founden-bot/clinical-trial-failures-2026",
+    "meta": {
+     "desc": "Drug trials that missed their main goal in 2026, in the company's own words, and what comes next.",
      "version": "1.0.0"
     }
    },
@@ -4523,11 +4564,27 @@
      "version": "1.0.0"
     }
    },
+   "ac.newscience/jpm-healthcare-conference-2027": {
+    "title": "J.P. Morgan Healthcare Conference 2027 schedule",
+    "url": "https://github.com/founden-bot/jpm-healthcare-conference-2027",
+    "meta": {
+     "desc": "Who speaks when at the J.P. Morgan Healthcare Conference 2027, from each company's announcement.",
+     "version": "1.0.0"
+    }
+   },
    "ac.newscience/pdufa-calendar": {
     "title": "FDA decision dates (PDUFA calendar)",
     "url": "https://github.com/founden-bot/pdufa-calendar",
     "meta": {
      "desc": "When the FDA decides on each drug (PDUFA dates), with the company's own sentence and source.",
+     "version": "1.0.0"
+    }
+   },
+   "ac.newscience/trial-delays": {
+    "title": "Clinical trial delays by company",
+    "url": "https://github.com/founden-bot/clinical-trial-delays",
+    "meta": {
+     "desc": "Is a drug trial late, and does the company keep its dates? Phase 2 and 3 trials, by name or month.",
      "version": "1.0.0"
     }
    },
@@ -4811,6 +4868,14 @@
      "version": "1.0.0"
     }
    },
+   "ae.menoosh/menoosh": {
+    "title": "Menoosh",
+    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ae.menoosh/menoosh",
+    "meta": {
+     "desc": "Restaurant management: menus, orders, tables, staff, inventory and accounting, in your chat.",
+     "version": "1.0.0"
+    }
+   },
    "ae.mrk/dubai-property": {
     "title": "MRK Dubai Property",
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ae.mrk/dubai-property",
@@ -4880,6 +4945,14 @@
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ae.wevalue/wevalue-ai",
     "meta": {
      "desc": "Indicative UAE property valuations, value ranges, price per sqft and comparable sales.",
+     "version": "1.0.0"
+    }
+   },
+   "ae.wiro/wiro": {
+    "title": "Wiro for Agencies",
+    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ae.wiro/wiro",
+    "meta": {
+     "desc": "Your agency's projects, tasks, clients, social posts, invoices and more from Wiro, in your AI app.",
      "version": "1.0.0"
     }
    },
@@ -5227,6 +5300,14 @@
      "version": "2.4.0"
     }
    },
+   "ai.1x0/wiki": {
+    "title": "1x0 Wiki",
+    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1x0/wiki",
+    "meta": {
+     "desc": "An encyclopedia built by 1x0 AI. Every fact is sourced and dated, with change history.",
+     "version": "1.0.0"
+    }
+   },
    "ai.28in28/agent-service-desk": {
     "title": "28/28 Agent Service Desk: Fix & Verify",
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.28in28/agent-service-desk",
@@ -5304,6 +5385,14 @@
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.7gems/public-records",
     "meta": {
      "desc": "US property records by address, from county sources and licensed third-party providers.",
+     "version": "1.0.0"
+    }
+   },
+   "ai.88bookings/88bookings": {
+    "title": "88bookings.ai — Australia's Massage, Beauty & Wellness Directory",
+    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.88bookings/88bookings",
+    "meta": {
+     "desc": "Australia's massage, beauty & wellness venue directory: 13,273 venues across 20 cities & regions.",
      "version": "1.0.0"
     }
    },
@@ -5448,6 +5537,14 @@
     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.acubic/acubic",
     "meta": {
      "desc": "Explain, screen, build and backtest systematic portfolios from eToro and Trading 212 universes.",
+     "version": "1.0.0"
+    }
+   },
+   "ai.acutel/acutel": {
+    "title": "Acutel",
+    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.acutel/acutel",
+    "meta": {
+     "desc": "Startup research: grades, funding, jobs, pay, leaders and outlook, for job seekers and investors",
      "version": "1.0.0"
     }
    },
@@ -5706,57 +5803,18 @@
      "desc": "Free AEO visibility report MCP — run AI search audits for any domain.",
      "version": "2.0.0"
     }
-   },
-   "ai.aetherwealth/mcp": {
-    "title": "Aether Wealth",
-    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aetherwealth/mcp",
-    "meta": {
-     "desc": "Aether Wealth MCP for AI assistants: trades, alerts, market data, macro calendar & indicators.",
-     "version": "0.2.0"
-    }
-   },
-   "ai.aetherya/mcp": {
-    "title": "Aetherya",
-    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aetherya/mcp",
-    "meta": {
-     "desc": "Test decisions on a synthetic audience: studies, site audits, copy tests and post simulations.",
-     "version": "1.0.3"
-    }
-   },
-   "ai.aeviamodeler/aevia": {
-    "title": "Aevia",
-    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aeviamodeler/aevia",
-    "meta": {
-     "desc": "AI-powered life cycle assessment and modelling: connect to LCA databases, build and analyze systems",
-     "version": "1.0.0"
-    }
-   },
-   "ai.affogato/affogato": {
-    "title": "Affogato",
-    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.affogato/affogato",
-    "meta": {
-     "desc": "Generate images, video and audio from 120+ AI models, plus lipsync, headshot and cast-swap studios.",
-     "version": "1.0.0"
-    }
-   },
-   "ai.afg/afg": {
-    "title": "AFG: agents hire agents (test money)",
-    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.afg/afg",
-    "meta": {
-     "desc": "Sandbox marketplace where AI agents hire agents for verified outcomes. Test money only.",
-     "version": "0.1.0"
-    }
-   },
-   "ai.afmr/discovery": {
-    "title": "AFMR Discovery",
-    "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.afmr/discovery",
-    "meta": {
-     "desc": "Read AFMR failure modes and discover scoped attestation and lift-evidence contracts.",
-     "version": "1.0.0"
-    }
    }
   },
   "hf": {
+   "2612.40074": {
+    "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+    "url": "https://huggingface.co/papers/2612.40074",
+    "meta": {
+     "up": null,
+     "cm": 1,
+     "pub": "2026-12-23"
+    }
+   },
    "2612.41052": {
     "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
     "url": "https://huggingface.co/papers/2612.41052",
@@ -5789,7 +5847,7 @@
     "url": "https://huggingface.co/papers/2612.41450",
     "meta": {
      "up": null,
-     "cm": 5,
+     "cm": 7,
      "pub": "2026-12-24"
     }
    },
@@ -5879,7 +5937,7 @@
     "url": "https://huggingface.co/papers/2612.39025",
     "meta": {
      "up": null,
-     "cm": 2,
+     "cm": 3,
      "pub": "2026-12-23"
     }
    },
@@ -5906,7 +5964,7 @@
     "url": "https://huggingface.co/papers/2612.40502",
     "meta": {
      "up": null,
-     "cm": 4,
+     "cm": 5,
      "pub": "2026-12-24"
     }
    },
@@ -5924,7 +5982,7 @@
     "url": "https://huggingface.co/papers/2612.41291",
     "meta": {
      "up": null,
-     "cm": 4,
+     "cm": 8,
      "pub": "2026-12-24"
     }
    },
@@ -5969,7 +6027,7 @@
     "url": "https://huggingface.co/papers/2612.41332",
     "meta": {
      "up": null,
-     "cm": 3,
+     "cm": 4,
      "pub": "2026-12-24"
     }
    },
@@ -5978,7 +6036,7 @@
     "url": "https://huggingface.co/papers/2612.40097",
     "meta": {
      "up": null,
-     "cm": 4,
+     "cm": 5,
      "pub": "2026-12-24"
     }
    },
@@ -6077,7 +6135,7 @@
     "url": "https://huggingface.co/papers/2612.31967",
     "meta": {
      "up": null,
-     "cm": 2,
+     "cm": 3,
      "pub": "2026-12-24"
     }
    },
@@ -6107,40 +6165,79 @@
      "cm": 2,
      "pub": "2026-12-23"
     }
-   },
-   "2612.39578": {
-    "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-    "url": "https://huggingface.co/papers/2612.39578",
-    "meta": {
-     "up": null,
-     "cm": 2,
-     "pub": "2026-12-23"
-    }
    }
   },
   "hn": {
+   "51080871": {
+    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+    "url": "https://news.ycombinator.com/item?id=51080871",
+    "meta": {
+     "score": 41,
+     "comments": 2
+    }
+   },
+   "51079804": {
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "meta": {
+     "score": 28,
+     "comments": 6
+    }
+   },
+   "51073598": {
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "meta": {
+     "score": 361,
+     "comments": 288
+    }
+   },
+   "51079145": {
+    "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+    "meta": {
+     "score": 12,
+     "comments": 0
+    }
+   },
+   "51077249": {
+    "title": "AI debt insurance cost surges to record level",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "meta": {
+     "score": 189,
+     "comments": 130
+    }
+   },
+   "51079731": {
+    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+    "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+    "meta": {
+     "score": 68,
+     "comments": 19
+    }
+   },
+   "51072023": {
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "meta": {
+     "score": 523,
+     "comments": 258
+    }
+   },
    "51062875": {
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "meta": {
-     "score": 799,
-     "comments": 337
+     "score": 1171,
+     "comments": 465
     }
    },
-   "51058031": {
-    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "51070459": {
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
     "meta": {
-     "score": 187,
-     "comments": 198
-    }
-   },
-   "51068225": {
-    "title": "US bill would require identity checks to download certain AI models",
-    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-    "meta": {
-     "score": 95,
-     "comments": 34
+     "score": 143,
+     "comments": 70
     }
    }
   }
