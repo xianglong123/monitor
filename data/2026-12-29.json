@@ -1,0 +1,604 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T12:34:46+08:00",
+ "baseline": false,
+ "sources": {
+  "openrouter": {
+   "new": [],
+   "changed": [
+    {
+     "id": "meta/muse-glimmer-1.5",
+     "title": "Meta: Muse Glimmer 1.5",
+     "url": "https://openrouter.ai/models/meta/muse-glimmer-1.5",
+     "from": {
+      "prompt": 0.29,
+      "completion": 1.2,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.3,
+      "completion": 1.2,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash-1017",
+     "title": "DeepSeek: DeepSeek V4.1 Flash 1017",
+     "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1017",
+     "from": {
+      "prompt": 0.098,
+      "completion": 0.294,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.04,
+      "completion": 0.3,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "inclusionai/ling-3.1-flash",
+     "title": "inclusionAI: Ling 3.1 Flash",
+     "url": "https://openrouter.ai/models/inclusionai/ling-3.1-flash",
+     "from": {
+      "prompt": 0.075,
+      "completion": 0.225,
+      "ctx": 1048576
+     },
+     "to": {
+      "prompt": 0.4,
+      "completion": 1.2,
+      "ctx": 1048576
+     }
+    },
+    {
+     "id": "google/gemma-4-26b-a4b-it",
+     "title": "Google: Gemma 4 26B A4B ",
+     "url": "https://openrouter.ai/models/google/gemma-4-26b-a4b-it",
+     "from": {
+      "prompt": 0.0562,
+      "completion": 0.1688,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.0638,
+      "completion": 0.1913,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "google/gemma-4-31b-it",
+     "title": "Google: Gemma 4 31B",
+     "url": "https://openrouter.ai/models/google/gemma-4-31b-it",
+     "from": {
+      "prompt": 0.035,
+      "completion": 0.058,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.08,
+      "completion": 0.133,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "qwen/qwen3-coder-30b-a3b-instruct",
+     "title": "Qwen: Qwen3 Coder 30B A3B Instruct",
+     "url": "https://openrouter.ai/models/qwen/qwen3-coder-30b-a3b-instruct",
+     "from": {
+      "prompt": 0.15,
+      "completion": 0.6,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.07,
+      "completion": 0.28,
+      "ctx": 262144
+     }
+    },
+    {
+     "id": "qwen/qwen3-235b-a22b-2507",
+     "title": "Qwen: Qwen3 235B A22B Instruct 2507",
+     "url": "https://openrouter.ai/models/qwen/qwen3-235b-a22b-2507",
+     "from": {
+      "prompt": 0.14,
+      "completion": 0.8,
+      "ctx": 262144
+     },
+     "to": {
+      "prompt": 0.09,
+      "completion": 0.55,
+      "ctx": 262144
+     }
+    }
+   ],
+   "gone": [
+    {
+     "id": "google/gemini-3.1-flash-lite-preview",
+     "title": "Google: Gemini 3.1 Flash Lite Preview",
+     "url": "https://openrouter.ai/models/google/gemini-3.1-flash-lite-preview"
+    },
+    {
+     "id": "google/gemini-3.1-flash-image-preview",
+     "title": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+     "url": "https://openrouter.ai/models/google/gemini-3.1-flash-image-preview"
+    },
+    {
+     "id": "google/gemini-3-pro-image-preview",
+     "title": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
+     "url": "https://openrouter.ai/models/google/gemini-3-pro-image-preview"
+    },
+    {
+     "id": "anthropic/claude-opus-4.1:batch",
+     "title": "Anthropic: Claude Opus 4.1 (batch)",
+     "url": "https://openrouter.ai/models/anthropic/claude-opus-4.1"
+    },
+    {
+     "id": "google/gemini-2.5-pro-preview",
+     "title": "Google: Gemini 2.5 Pro Preview 06-05",
+     "url": "https://openrouter.ai/models/google/gemini-2.5-pro-preview"
+    }
+   ]
+  },
+  "mcp": {
+   "new": [
+    {
+     "id": "ac.anticheat/ocean-anticheat",
+     "title": "Ocean Anti-Cheat",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ac.anticheat/ocean-anticheat",
+     "meta": {
+      "desc": "Look up scanned players, read risk scores, create and read Ocean PC scan pins, manage webhooks.",
+      "version": "1.0.0"
+     }
+    },
+    {
+     "id": "ac.newscience/biotech-licensing-deals-2026",
+     "title": "Drug licensing deals of 2026",
+     "url": "https://github.com/founden-bot/biotech-licensing-deals-2026",
+     "meta": {
+      "desc": "Who licensed which drug in 2026, the upfront payment, the phase and the source (from $50 million).",
+      "version": "1.0.0"
+     }
+    },
+    {
+     "id": "ac.newscience/drugs-in-development",
+     "title": "Drugs in development by disease",
+     "url": "https://github.com/founden-bot/drugs-in-development",
+     "meta": {
+      "desc": "Every drug a company tests in people now, by disease: phase, company, trial numbers, what is next.",
+      "version": "1.0.0"
+     }
+    },
+    {
+     "id": "ac.newscience/expected-trial-results",
+     "title": "Trial results expected in 2027",
+     "url": "https://github.com/founden-bot/expected-trial-results-2027",
+     "meta": {
+      "desc": "2027 trial readouts by drug, ticker or NCT number, with sources and primary completion dates.",
+      "version": "1.1.0"
+     }
+    },
+    {
+     "id": "ac.newscience/nct-to-pubmed",
+     "title": "Clinical trial publications by NCT number",
+     "url": "https://github.com/founden-bot/clinical-trial-readouts",
+     "meta": {
+      "desc": "Find PubMed papers, DOIs and registry results dates for clinical trials by NCT number.",
+      "version": "1.0.0"
+     }
+    }
+   ],
+   "changed": [],
+   "gone": []
+  },
+  "hf": {
+   "new": [
+    {
+     "id": "2612.27445",
+     "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+     "url": "https://huggingface.co/papers/2612.27445",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-22"
+     }
+    },
+    {
+     "id": "2612.38874",
+     "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+     "url": "https://huggingface.co/papers/2612.38874",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-23"
+     }
+    },
+    {
+     "id": "2612.42338",
+     "title": "Code2World2Action: Code-Guided World Action Models",
+     "url": "https://huggingface.co/papers/2612.42338",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-25"
+     }
+    },
+    {
+     "id": "2612.41890",
+     "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+     "url": "https://huggingface.co/papers/2612.41890",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-25"
+     }
+    },
+    {
+     "id": "2612.42213",
+     "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+     "url": "https://huggingface.co/papers/2612.42213",
+     "meta": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-25"
+     }
+    },
+    {
+     "id": "2612.40160",
+     "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+     "url": "https://huggingface.co/papers/2612.40160",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.38166",
+     "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+     "url": "https://huggingface.co/papers/2612.38166",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-23"
+     }
+    },
+    {
+     "id": "2612.27322",
+     "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+     "url": "https://huggingface.co/papers/2612.27322",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-16"
+     }
+    },
+    {
+     "id": "2612.40950",
+     "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+     "url": "https://huggingface.co/papers/2612.40950",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.32646",
+     "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+     "url": "https://huggingface.co/papers/2612.32646",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-19"
+     }
+    },
+    {
+     "id": "2612.40707",
+     "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+     "url": "https://huggingface.co/papers/2612.40707",
+     "meta": {
+      "up": null,
+      "cm": 4,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.41448",
+     "title": "Motion World Models for Robot Control",
+     "url": "https://huggingface.co/papers/2612.41448",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.40750",
+     "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+     "url": "https://huggingface.co/papers/2612.40750",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.37545",
+     "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+     "url": "https://huggingface.co/papers/2612.37545",
+     "meta": {
+      "up": null,
+      "cm": 5,
+      "pub": "2026-12-22"
+     }
+    },
+    {
+     "id": "2612.27098",
+     "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+     "url": "https://huggingface.co/papers/2612.27098",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-21"
+     }
+    },
+    {
+     "id": "2612.41334",
+     "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+     "url": "https://huggingface.co/papers/2612.41334",
+     "meta": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.37753",
+     "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+     "url": "https://huggingface.co/papers/2612.37753",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-22"
+     }
+    },
+    {
+     "id": "2612.40423",
+     "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+     "url": "https://huggingface.co/papers/2612.40423",
+     "meta": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.40471",
+     "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+     "url": "https://huggingface.co/papers/2612.40471",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.37610",
+     "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+     "url": "https://huggingface.co/papers/2612.37610",
+     "meta": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-12-23"
+     }
+    },
+    {
+     "id": "2612.41456",
+     "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+     "url": "https://huggingface.co/papers/2612.41456",
+     "meta": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-12-24"
+     }
+    },
+    {
+     "id": "2612.34357",
+     "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+     "url": "https://huggingface.co/papers/2612.34357",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-21"
+     }
+    },
+    {
+     "id": "2612.35525",
+     "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+     "url": "https://huggingface.co/papers/2612.35525",
+     "meta": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-21"
+     }
+    },
+    {
+     "id": "2612.39241",
+     "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+     "url": "https://huggingface.co/papers/2612.39241",
+     "meta": {
+      "up": null,
+      "cm": 4,
+      "pub": "2026-12-23"
+     }
+    },
+    {
+     "id": "2612.40783",
+     "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+     "url": "https://huggingface.co/papers/2612.40783",
+     "meta": {
+      "up": null,
+      "cm": 3,
+      "pub": "2026-12-24"
+     }
+    }
+   ],
+   "changed": [
+    {
+     "id": "2612.40074",
+     "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+     "url": "https://huggingface.co/papers/2612.40074",
+     "from": {
+      "up": null,
+      "cm": 1,
+      "pub": "2026-12-23"
+     },
+     "to": {
+      "up": null,
+      "cm": 2,
+      "pub": "2026-12-23"
+     }
+    },
+    {
+     "id": "2612.41450",
+     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+     "url": "https://huggingface.co/papers/2612.41450",
+     "from": {
+      "up": null,
+      "cm": 7,
+      "pub": "2026-12-24"
+     },
+     "to": {
+      "up": null,
+      "cm": 11,
+      "pub": "2026-12-24"
+     }
+    }
+   ],
+   "gone": []
+  },
+  "hn": {
+   "new": [
+    {
+     "id": "51093837",
+     "title": "Time to DeClaude",
+     "url": "https://de-claude.net/",
+     "meta": {
+      "score": 1420,
+      "comments": 315
+     }
+    },
+    {
+     "id": "51093851",
+     "title": "Check if Claude Desktop's hidden device check ran on your computer",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check",
+     "meta": {
+      "score": 786,
+      "comments": 282
+     }
+    },
+    {
+     "id": "51096845",
+     "title": "Inference Cooperative",
+     "url": "https://inference.coop/",
+     "meta": {
+      "score": 50,
+      "comments": 9
+     }
+    },
+    {
+     "id": "51086611",
+     "title": "Anthropic is stealing researchers' work and banning their accounts?",
+     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+     "meta": {
+      "score": 1915,
+      "comments": 554
+     }
+    },
+    {
+     "id": "51097445",
+     "title": "Removing a fraud prevention test from Claude",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "meta": {
+      "score": 145,
+      "comments": 122
+     }
+    },
+    {
+     "id": "51093899",
+     "title": "Fraude – Anthropic Wall of Shame",
+     "url": "https://edison-land.github.io/fraude/?lang=en",
+     "meta": {
+      "score": 461,
+      "comments": 93
+     }
+    },
+    {
+     "id": "51086720",
+     "title": "FastAPI now supports MCP (powered by FastMCP)",
+     "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+     "meta": {
+      "score": 202,
+      "comments": 45
+     }
+    },
+    {
+     "id": "51065739",
+     "title": "Biology won't fall to AI the way math did",
+     "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+     "meta": {
+      "score": 132,
+      "comments": 218
+     }
+    },
+    {
+     "id": "51093486",
+     "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+     "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+     "meta": {
+      "score": 34,
+      "comments": 1
+     }
+    },
+    {
+     "id": "51096430",
+     "title": "American companies must protect 'open-weight' AI from regulatory capture",
+     "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+     "meta": {
+      "score": 47,
+      "comments": 2
+     }
+    }
+   ],
+   "changed": [],
+   "gone": []
+  }
+ },
+ "counts": {
+  "openrouter": {
+   "new": 0,
+   "changed": 7,
+   "gone": 5,
+   "total": 491
+  },
+  "mcp": {
+   "new": 5,
+   "changed": 0,
+   "gone": 0,
+   "total": 165
+  },
+  "hf": {
+   "new": 25,
+   "changed": 2,
+   "gone": 0,
+   "total": 40
+  },
+  "hn": {
+   "new": 10,
+   "changed": 0,
+   "gone": 0,
+   "total": 10
+  }
+ }
+}
